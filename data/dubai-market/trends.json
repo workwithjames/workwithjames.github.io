@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:54:31.767Z",
+  "generated_at": "2026-12-11T10:25:00.293Z",
   "history_start": "2026-08-17",
-  "latest_date": "2026-12-08",
-  "snapshots": 62,
+  "latest_date": "2026-12-09",
+  "snapshots": 63,
   "windows": [
     7,
     30,
     90
   ],
   "market": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "current": {
-      "total_transactions": 89019,
+      "total_transactions": 89881,
       "areas": 168,
-      "median_sale_price_aed": 1281036
+      "median_sale_price_aed": 1280000
     },
     "changes": {
       "7d": {
-        "median_sale_price_aed_pct": -0.32,
-        "total_transactions_pct": 3.15
+        "median_sale_price_aed_pct": -0.4,
+        "total_transactions_pct": 4.14
       },
       "30d": {
-        "median_sale_price_aed_pct": 1.5,
-        "total_transactions_pct": 19.88
+        "median_sale_price_aed_pct": 1.34,
+        "total_transactions_pct": 19.47
       },
       "90d": {
-        "median_sale_price_aed_pct": 7.36,
-        "total_transactions_pct": 107.97
+        "median_sale_price_aed_pct": 6.92,
+        "total_transactions_pct": 105.84
       }
     },
     "series": [
@@ -402,6 +402,12 @@
         "total_transactions": 89019,
         "areas": 168,
         "median_sale_price_aed": 1281036
+      },
+      {
+        "date": "2026-12-09",
+        "total_transactions": 89881,
+        "areas": 168,
+        "median_sale_price_aed": 1280000
       }
     ]
   },
@@ -411,30 +417,30 @@
         "current": {
           "median_price_aed": 1505000,
           "median_price_per_sqm_aed": 15639,
-          "gross_rental_yield_pct": 5.18,
+          "gross_rental_yield_pct": 5.2,
           "annual_rent_per_sqm_aed": null,
           "sample_size": 20,
           "sale_sample": 20,
-          "rent_sample": 117
+          "rent_sample": 118
         },
         "confidence": "Low",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0.02,
+            "gross_rental_yield_pp": 0.04,
             "sample_size_pct": 0
           },
           "30d": {
             "median_price_aed_pct": -5.35,
             "median_price_per_sqm_aed_pct": -1.6,
-            "gross_rental_yield_pp": 0.13,
+            "gross_rental_yield_pp": 0.15,
             "sample_size_pct": 17.65
           },
           "90d": {
             "median_price_aed_pct": -8.71,
             "median_price_per_sqm_aed_pct": -11.31,
-            "gross_rental_yield_pp": 0.6,
+            "gross_rental_yield_pp": 0.62,
             "sample_size_pct": 42.86
           }
         },
@@ -1058,38 +1064,48 @@
             "sample_size": 20,
             "sale_sample": 20,
             "rent_sample": 117
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1505000,
+            "median_price_per_sqm_aed": 15639,
+            "gross_rental_yield_pct": 5.2,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 20,
+            "sale_sample": 20,
+            "rent_sample": 118
           }
         ]
       },
       "Al Barsha South Fifth": {
         "current": {
           "median_price_aed": 1050000,
-          "median_price_per_sqm_aed": 17381,
-          "gross_rental_yield_pct": 6.11,
+          "median_price_per_sqm_aed": 17351,
+          "gross_rental_yield_pct": 6.12,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 918,
-          "sale_sample": 918,
+          "sample_size": 931,
+          "sale_sample": 931,
           "rent_sample": 21
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": -1.53,
-            "median_price_per_sqm_aed_pct": 0.54,
-            "gross_rental_yield_pp": -0.12,
-            "sample_size_pct": 8.51
+            "median_price_per_sqm_aed_pct": 0.37,
+            "gross_rental_yield_pp": -0.11,
+            "sample_size_pct": 10.05
           },
           "30d": {
-            "median_price_aed_pct": -2.88,
-            "median_price_per_sqm_aed_pct": 0.92,
-            "gross_rental_yield_pp": -0.23,
-            "sample_size_pct": 35
+            "median_price_aed_pct": -2.99,
+            "median_price_per_sqm_aed_pct": 0.75,
+            "gross_rental_yield_pp": -0.22,
+            "sample_size_pct": 34.34
           },
           "90d": {
             "median_price_aed_pct": -2.62,
-            "median_price_per_sqm_aed_pct": 0.38,
-            "gross_rental_yield_pp": -0.33,
-            "sample_size_pct": 166.09
+            "median_price_per_sqm_aed_pct": 0.21,
+            "gross_rental_yield_pp": -0.32,
+            "sample_size_pct": 166.76
           }
         },
         "series": [
@@ -1712,38 +1728,48 @@
             "sample_size": 918,
             "sale_sample": 918,
             "rent_sample": 21
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1050000,
+            "median_price_per_sqm_aed": 17351,
+            "gross_rental_yield_pct": 6.12,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 931,
+            "sale_sample": 931,
+            "rent_sample": 21
           }
         ]
       },
       "Al Barsha South Fourth": {
         "current": {
-          "median_price_aed": 979200,
-          "median_price_per_sqm_aed": 15388,
+          "median_price_aed": 979839,
+          "median_price_per_sqm_aed": 15380,
           "gross_rental_yield_pct": 6.21,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 4063,
-          "sale_sample": 4063,
+          "sample_size": 4101,
+          "sale_sample": 4101,
           "rent_sample": 162
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.41,
-            "median_price_per_sqm_aed_pct": 0.14,
+            "median_price_aed_pct": 0.48,
+            "median_price_per_sqm_aed_pct": 0.08,
             "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 2.47
+            "sample_size_pct": 3.43
           },
           "30d": {
-            "median_price_aed_pct": 0.95,
-            "median_price_per_sqm_aed_pct": 0.51,
+            "median_price_aed_pct": 1.01,
+            "median_price_per_sqm_aed_pct": 0.42,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 19.64
+            "sample_size_pct": 19.15
           },
           "90d": {
-            "median_price_aed_pct": 2,
-            "median_price_per_sqm_aed_pct": 1.63,
+            "median_price_aed_pct": 2.07,
+            "median_price_per_sqm_aed_pct": 1.52,
             "gross_rental_yield_pp": -0.11,
-            "sample_size_pct": 114.29
+            "sample_size_pct": 111.28
           }
         },
         "series": [
@@ -2366,38 +2392,48 @@
             "sample_size": 4063,
             "sale_sample": 4063,
             "rent_sample": 162
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 979839,
+            "median_price_per_sqm_aed": 15380,
+            "gross_rental_yield_pct": 6.21,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 4101,
+            "sale_sample": 4101,
+            "rent_sample": 162
           }
         ]
       },
       "Al Barshaa South Second": {
         "current": {
           "median_price_aed": 855000,
-          "median_price_per_sqm_aed": 18371,
-          "gross_rental_yield_pct": 5.34,
+          "median_price_per_sqm_aed": 18345,
+          "gross_rental_yield_pct": 5.35,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 445,
-          "sale_sample": 445,
+          "sample_size": 449,
+          "sale_sample": 449,
           "rent_sample": 10
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": -0.02,
-            "median_price_per_sqm_aed_pct": 0.25,
-            "gross_rental_yield_pp": -0.02,
-            "sample_size_pct": 4.46
+            "median_price_per_sqm_aed_pct": 0.11,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 5.4
           },
           "30d": {
-            "median_price_aed_pct": 1.66,
-            "median_price_per_sqm_aed_pct": -1.99,
-            "gross_rental_yield_pp": 0.1,
-            "sample_size_pct": 25
+            "median_price_aed_pct": 1.79,
+            "median_price_per_sqm_aed_pct": -1.62,
+            "gross_rental_yield_pp": 0.08,
+            "sample_size_pct": 23.01
           },
           "90d": {
             "median_price_aed_pct": -4.04,
-            "median_price_per_sqm_aed_pct": 1.1,
-            "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 154.29
+            "median_price_per_sqm_aed_pct": 0.78,
+            "gross_rental_yield_pp": 0.05,
+            "sample_size_pct": 148.07
           }
         },
         "series": [
@@ -3020,38 +3056,48 @@
             "sample_size": 445,
             "sale_sample": 445,
             "rent_sample": 10
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 855000,
+            "median_price_per_sqm_aed": 18345,
+            "gross_rental_yield_pct": 5.35,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 449,
+            "sale_sample": 449,
+            "rent_sample": 10
           }
         ]
       },
       "Al Barshaa South Third": {
         "current": {
-          "median_price_aed": 865000,
-          "median_price_per_sqm_aed": 16759,
+          "median_price_aed": 869000,
+          "median_price_per_sqm_aed": 16750,
           "gross_rental_yield_pct": 4.48,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1241,
-          "sale_sample": 1241,
+          "sample_size": 1261,
+          "sale_sample": 1261,
           "rent_sample": 170
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -0.46,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": -0.05,
             "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 1.64
+            "sample_size_pct": 3.28
           },
           "30d": {
-            "median_price_aed_pct": 1.76,
-            "median_price_per_sqm_aed_pct": -1.12,
-            "gross_rental_yield_pp": 0.05,
-            "sample_size_pct": 15.01
+            "median_price_aed_pct": 1.35,
+            "median_price_per_sqm_aed_pct": -0.69,
+            "gross_rental_yield_pp": 0.02,
+            "sample_size_pct": 15.48
           },
           "90d": {
-            "median_price_aed_pct": 0.42,
-            "median_price_per_sqm_aed_pct": -3.13,
+            "median_price_aed_pct": 0.75,
+            "median_price_per_sqm_aed_pct": -3.17,
             "gross_rental_yield_pp": 0.13,
-            "sample_size_pct": 90.63
+            "sample_size_pct": 91.93
           }
         },
         "series": [
@@ -3674,6 +3720,16 @@
             "sample_size": 1241,
             "sale_sample": 1241,
             "rent_sample": 170
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 869000,
+            "median_price_per_sqm_aed": 16750,
+            "gross_rental_yield_pct": 4.48,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1261,
+            "sale_sample": 1261,
+            "rent_sample": 170
           }
         ]
       },
@@ -3696,16 +3752,16 @@
             "sample_size_pct": 3.45
           },
           "30d": {
-            "median_price_aed_pct": -1.84,
-            "median_price_per_sqm_aed_pct": -1.19,
-            "gross_rental_yield_pp": 0.08,
-            "sample_size_pct": 11.11
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": -1.64,
+            "gross_rental_yield_pp": 0.12,
+            "sample_size_pct": 7.14
           },
           "90d": {
-            "median_price_aed_pct": 2.69,
-            "median_price_per_sqm_aed_pct": -2.48,
-            "gross_rental_yield_pp": 0.16,
-            "sample_size_pct": 130.77
+            "median_price_aed_pct": 4.71,
+            "median_price_per_sqm_aed_pct": -2.28,
+            "gross_rental_yield_pp": 0.15,
+            "sample_size_pct": 114.29
           }
         },
         "series": [
@@ -4328,6 +4384,16 @@
             "sample_size": 30,
             "sale_sample": 30,
             "rent_sample": 8
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 667500,
+            "median_price_per_sqm_aed": 10204,
+            "gross_rental_yield_pct": 7.41,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 30,
+            "sale_sample": 30,
+            "rent_sample": 8
           }
         ]
       },
@@ -4350,16 +4416,16 @@
             "sample_size_pct": 1.35
           },
           "30d": {
-            "median_price_aed_pct": -4.83,
-            "median_price_per_sqm_aed_pct": 0.75,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 26.79
+            "median_price_aed_pct": -3.19,
+            "median_price_per_sqm_aed_pct": 0.48,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 22.15
           },
           "90d": {
-            "median_price_aed_pct": -33.73,
-            "median_price_per_sqm_aed_pct": 4.52,
+            "median_price_aed_pct": -33.87,
+            "median_price_per_sqm_aed_pct": 4.48,
             "gross_rental_yield_pp": -0.1,
-            "sample_size_pct": 172.56
+            "sample_size_pct": 162.45
           }
         },
         "series": [
@@ -4982,6 +5048,16 @@
             "sample_size": 1202,
             "sale_sample": 1202,
             "rent_sample": 31
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 776500,
+            "median_price_per_sqm_aed": 18572,
+            "gross_rental_yield_pct": 3.63,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1202,
+            "sale_sample": 1202,
+            "rent_sample": 31
           }
         ]
       },
@@ -4991,8 +5067,8 @@
           "median_price_per_sqm_aed": 17332,
           "gross_rental_yield_pct": 4.5,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1399,
-          "sale_sample": 1399,
+          "sample_size": 1401,
+          "sale_sample": 1401,
           "rent_sample": 16
         },
         "confidence": "Medium",
@@ -5001,19 +5077,19 @@
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": -0.82,
             "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 5.74
+            "sample_size_pct": 5.9
           },
           "30d": {
-            "median_price_aed_pct": 2.88,
-            "median_price_per_sqm_aed_pct": -3.02,
-            "gross_rental_yield_pp": 0.13,
-            "sample_size_pct": 33.49
+            "median_price_aed_pct": 0.49,
+            "median_price_per_sqm_aed_pct": -1.51,
+            "gross_rental_yield_pp": 0.06,
+            "sample_size_pct": 29.12
           },
           "90d": {
-            "median_price_aed_pct": 15.37,
-            "median_price_per_sqm_aed_pct": -9.14,
+            "median_price_aed_pct": 15.79,
+            "median_price_per_sqm_aed_pct": -9.08,
             "gross_rental_yield_pp": 0.34,
-            "sample_size_pct": 160.04
+            "sample_size_pct": 144.08
           }
         },
         "series": [
@@ -5636,38 +5712,48 @@
             "sample_size": 1399,
             "sale_sample": 1399,
             "rent_sample": 16
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1100000,
+            "median_price_per_sqm_aed": 17332,
+            "gross_rental_yield_pct": 4.5,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1401,
+            "sale_sample": 1401,
+            "rent_sample": 16
           }
         ]
       },
       "Al Hebiah Fourth": {
         "current": {
-          "median_price_aed": 814660,
+          "median_price_aed": 813930,
           "median_price_per_sqm_aed": 13125,
           "gross_rental_yield_pct": 5.88,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 865,
-          "sale_sample": 865,
+          "sample_size": 872,
+          "sale_sample": 872,
           "rent_sample": 41
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
+            "median_price_aed_pct": -0.09,
             "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 1.65
+            "sample_size_pct": 2.47
           },
           "30d": {
-            "median_price_aed_pct": 1.58,
-            "median_price_per_sqm_aed_pct": -0.86,
-            "gross_rental_yield_pp": 0.08,
-            "sample_size_pct": 17.53
+            "median_price_aed_pct": 1.74,
+            "median_price_per_sqm_aed_pct": -0.76,
+            "gross_rental_yield_pp": 0.07,
+            "sample_size_pct": 16.89
           },
           "90d": {
-            "median_price_aed_pct": -0.58,
+            "median_price_aed_pct": -1.51,
             "median_price_per_sqm_aed_pct": -3.56,
             "gross_rental_yield_pp": 0.23,
-            "sample_size_pct": 105.46
+            "sample_size_pct": 104.22
           }
         },
         "series": [
@@ -6290,38 +6376,48 @@
             "sample_size": 865,
             "sale_sample": 865,
             "rent_sample": 41
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 813930,
+            "median_price_per_sqm_aed": 13125,
+            "gross_rental_yield_pct": 5.88,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 872,
+            "sale_sample": 872,
+            "rent_sample": 41
           }
         ]
       },
       "Al Hebiah Second": {
         "current": {
           "median_price_aed": 588000,
-          "median_price_per_sqm_aed": 16227,
+          "median_price_per_sqm_aed": 16236,
           "gross_rental_yield_pct": 11.37,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 414,
-          "sale_sample": 414,
+          "sample_size": 420,
+          "sale_sample": 420,
           "rent_sample": 31
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0.36,
-            "median_price_per_sqm_aed_pct": -0.03,
+            "median_price_per_sqm_aed_pct": 0.02,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 4.28
+            "sample_size_pct": 5.79
           },
           "30d": {
-            "median_price_aed_pct": 0.82,
-            "median_price_per_sqm_aed_pct": -0.29,
-            "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 13.74
+            "median_price_aed_pct": 0.84,
+            "median_price_per_sqm_aed_pct": -0.04,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 15.07
           },
           "90d": {
-            "median_price_aed_pct": 2.98,
-            "median_price_per_sqm_aed_pct": -1.16,
+            "median_price_aed_pct": 3.16,
+            "median_price_per_sqm_aed_pct": -1.11,
             "gross_rental_yield_pp": -0.45,
-            "sample_size_pct": 42.76
+            "sample_size_pct": 43.34
           }
         },
         "series": [
@@ -6944,38 +7040,48 @@
             "sample_size": 414,
             "sale_sample": 414,
             "rent_sample": 31
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 588000,
+            "median_price_per_sqm_aed": 16236,
+            "gross_rental_yield_pct": 11.37,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 420,
+            "sale_sample": 420,
+            "rent_sample": 31
           }
         ]
       },
       "Al Hebiah Third": {
         "current": {
           "median_price_aed": 1178880,
-          "median_price_per_sqm_aed": 18821,
+          "median_price_per_sqm_aed": 18820,
           "gross_rental_yield_pct": 5.62,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 651,
-          "sale_sample": 651,
+          "sample_size": 653,
+          "sale_sample": 653,
           "rent_sample": 29
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0.07,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": -0.01,
             "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 0.31
+            "sample_size_pct": 0.62
           },
           "30d": {
             "median_price_aed_pct": 0.16,
-            "median_price_per_sqm_aed_pct": -0.56,
+            "median_price_per_sqm_aed_pct": -0.57,
             "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 13.02
+            "sample_size_pct": 13.37
           },
           "90d": {
-            "median_price_aed_pct": 1.28,
-            "median_price_per_sqm_aed_pct": -2.39,
+            "median_price_aed_pct": 1.29,
+            "median_price_per_sqm_aed_pct": -2.38,
             "gross_rental_yield_pp": 0.15,
-            "sample_size_pct": 83.38
+            "sample_size_pct": 83.43
           }
         },
         "series": [
@@ -7598,38 +7704,48 @@
             "sample_size": 651,
             "sale_sample": 651,
             "rent_sample": 29
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1178880,
+            "median_price_per_sqm_aed": 18820,
+            "gross_rental_yield_pct": 5.62,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 653,
+            "sale_sample": 653,
+            "rent_sample": 29
           }
         ]
       },
       "Al Jadaf": {
         "current": {
-          "median_price_aed": 1238719,
-          "median_price_per_sqm_aed": 20522,
-          "gross_rental_yield_pct": 3.72,
+          "median_price_aed": 1240679,
+          "median_price_per_sqm_aed": 20508,
+          "gross_rental_yield_pct": 3.73,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1513,
-          "sale_sample": 1513,
-          "rent_sample": 107
+          "sample_size": 1525,
+          "sale_sample": 1525,
+          "rent_sample": 108
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -2.85,
-            "median_price_per_sqm_aed_pct": 0.72,
-            "gross_rental_yield_pp": -0.03,
-            "sample_size_pct": 41.53
+            "median_price_aed_pct": -2.69,
+            "median_price_per_sqm_aed_pct": 0.65,
+            "gross_rental_yield_pp": -0.02,
+            "sample_size_pct": 42.66
           },
           "30d": {
-            "median_price_aed_pct": -4.9,
-            "median_price_per_sqm_aed_pct": -0.48,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 91.52
+            "median_price_aed_pct": -4.27,
+            "median_price_per_sqm_aed_pct": -0.51,
+            "gross_rental_yield_pp": -0.03,
+            "sample_size_pct": 88.04
           },
           "90d": {
-            "median_price_aed_pct": -8.24,
-            "median_price_per_sqm_aed_pct": -4.07,
-            "gross_rental_yield_pp": 0.16,
-            "sample_size_pct": 266.34
+            "median_price_aed_pct": -8.1,
+            "median_price_per_sqm_aed_pct": -4.26,
+            "gross_rental_yield_pp": 0.17,
+            "sample_size_pct": 259.67
           }
         },
         "series": [
@@ -8252,6 +8368,16 @@
             "sample_size": 1513,
             "sale_sample": 1513,
             "rent_sample": 107
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1240679,
+            "median_price_per_sqm_aed": 20508,
+            "gross_rental_yield_pct": 3.73,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1525,
+            "sale_sample": 1525,
+            "rent_sample": 108
           }
         ]
       },
@@ -8261,8 +8387,8 @@
           "median_price_per_sqm_aed": 26742,
           "gross_rental_yield_pct": 5.15,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1203,
-          "sale_sample": 1203,
+          "sample_size": 1209,
+          "sale_sample": 1209,
           "rent_sample": 36
         },
         "confidence": "High",
@@ -8271,19 +8397,19 @@
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": -0.04,
             "gross_rental_yield_pp": -0.05,
-            "sample_size_pct": 0.75
+            "sample_size_pct": 1.26
           },
           "30d": {
             "median_price_aed_pct": 2,
             "median_price_per_sqm_aed_pct": -0.28,
             "gross_rental_yield_pp": 0.06,
-            "sample_size_pct": 10.77
+            "sample_size_pct": 10.51
           },
           "90d": {
             "median_price_aed_pct": 6.25,
-            "median_price_per_sqm_aed_pct": -0.38,
-            "gross_rental_yield_pp": 0.06,
-            "sample_size_pct": 107.41
+            "median_price_per_sqm_aed_pct": -0.7,
+            "gross_rental_yield_pp": 0.08,
+            "sample_size_pct": 99.18
           }
         },
         "series": [
@@ -8906,38 +9032,48 @@
             "sample_size": 1203,
             "sale_sample": 1203,
             "rent_sample": 36
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2550000,
+            "median_price_per_sqm_aed": 26742,
+            "gross_rental_yield_pct": 5.15,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1209,
+            "sale_sample": 1209,
+            "rent_sample": 36
           }
         ]
       },
       "Al Merkadh": {
         "current": {
-          "median_price_aed": 1340880,
-          "median_price_per_sqm_aed": 21273,
-          "gross_rental_yield_pct": 6.84,
+          "median_price_aed": 1330500,
+          "median_price_per_sqm_aed": 21268,
+          "gross_rental_yield_pct": 6.86,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1117,
-          "sale_sample": 1117,
-          "rent_sample": 46
+          "sample_size": 1136,
+          "sale_sample": 1136,
+          "rent_sample": 47
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -0.35,
-            "median_price_per_sqm_aed_pct": -0.08,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 2.01
+            "median_price_aed_pct": -1.12,
+            "median_price_per_sqm_aed_pct": -0.11,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 3.74
           },
           "30d": {
-            "median_price_aed_pct": -2.35,
-            "median_price_per_sqm_aed_pct": -0.52,
-            "gross_rental_yield_pp": 0.05,
-            "sample_size_pct": 19.98
+            "median_price_aed_pct": -2.17,
+            "median_price_per_sqm_aed_pct": -0.43,
+            "gross_rental_yield_pp": 0.06,
+            "sample_size_pct": 19.96
           },
           "90d": {
-            "median_price_aed_pct": -2.76,
-            "median_price_per_sqm_aed_pct": -0.62,
-            "gross_rental_yield_pp": 0.1,
-            "sample_size_pct": 112.36
+            "median_price_aed_pct": -3.16,
+            "median_price_per_sqm_aed_pct": -0.73,
+            "gross_rental_yield_pp": 0.13,
+            "sample_size_pct": 109.98
           }
         },
         "series": [
@@ -9560,38 +9696,48 @@
             "sample_size": 1117,
             "sale_sample": 1117,
             "rent_sample": 46
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1330500,
+            "median_price_per_sqm_aed": 21268,
+            "gross_rental_yield_pct": 6.86,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1136,
+            "sale_sample": 1136,
+            "rent_sample": 47
           }
         ]
       },
       "Al Satwa": {
         "current": {
-          "median_price_aed": 1537420,
-          "median_price_per_sqm_aed": 24032,
+          "median_price_aed": 1537421,
+          "median_price_per_sqm_aed": 24077,
           "gross_rental_yield_pct": 4.32,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 271,
-          "sale_sample": 271,
+          "sample_size": 276,
+          "sale_sample": 276,
           "rent_sample": 89
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0.99,
-            "median_price_per_sqm_aed_pct": 0.68,
+            "median_price_per_sqm_aed_pct": 0.87,
             "gross_rental_yield_pp": -0.03,
-            "sample_size_pct": 7.54
+            "sample_size_pct": 9.52
           },
           "30d": {
-            "median_price_aed_pct": 5.3,
-            "median_price_per_sqm_aed_pct": 1.04,
-            "gross_rental_yield_pp": -0.12,
-            "sample_size_pct": 24.88
+            "median_price_aed_pct": 2.15,
+            "median_price_per_sqm_aed_pct": 0.9,
+            "gross_rental_yield_pp": -0.1,
+            "sample_size_pct": 22.67
           },
           "90d": {
             "median_price_aed_pct": 2.19,
-            "median_price_per_sqm_aed_pct": 1.37,
-            "gross_rental_yield_pp": -0.2,
-            "sample_size_pct": 94.96
+            "median_price_per_sqm_aed_pct": 1.23,
+            "gross_rental_yield_pp": -0.19,
+            "sample_size_pct": 95.74
           }
         },
         "series": [
@@ -10214,38 +10360,48 @@
             "sample_size": 271,
             "sale_sample": 271,
             "rent_sample": 89
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1537421,
+            "median_price_per_sqm_aed": 24077,
+            "gross_rental_yield_pct": 4.32,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 276,
+            "sale_sample": 276,
+            "rent_sample": 89
           }
         ]
       },
       "Al Thanyah Fifth": {
         "current": {
           "median_price_aed": 1981328,
-          "median_price_per_sqm_aed": 23641,
-          "gross_rental_yield_pct": 4.37,
+          "median_price_per_sqm_aed": 23635,
+          "gross_rental_yield_pct": 4.5,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1004,
-          "sale_sample": 1004,
-          "rent_sample": 59
+          "sample_size": 1008,
+          "sale_sample": 1008,
+          "rent_sample": 60
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": -0.18,
-            "median_price_per_sqm_aed_pct": -0.05,
-            "gross_rental_yield_pp": -0.42,
-            "sample_size_pct": 1.01
+            "median_price_per_sqm_aed_pct": -0.08,
+            "gross_rental_yield_pp": -0.29,
+            "sample_size_pct": 1.41
           },
           "30d": {
-            "median_price_aed_pct": -0.5,
-            "median_price_per_sqm_aed_pct": -0.66,
-            "gross_rental_yield_pp": -0.39,
-            "sample_size_pct": 12.81
+            "median_price_aed_pct": -0.18,
+            "median_price_per_sqm_aed_pct": -0.38,
+            "gross_rental_yield_pp": -0.28,
+            "sample_size_pct": 12.12
           },
           "90d": {
-            "median_price_aed_pct": 0.69,
-            "median_price_per_sqm_aed_pct": -1.2,
-            "gross_rental_yield_pp": 0.07,
-            "sample_size_pct": 59.87
+            "median_price_aed_pct": 0.84,
+            "median_price_per_sqm_aed_pct": -1.1,
+            "gross_rental_yield_pp": 0.2,
+            "sample_size_pct": 59.24
           }
         },
         "series": [
@@ -10868,6 +11024,16 @@
             "sample_size": 1004,
             "sale_sample": 1004,
             "rent_sample": 59
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1981328,
+            "median_price_per_sqm_aed": 23635,
+            "gross_rental_yield_pct": 4.5,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1008,
+            "sale_sample": 1008,
+            "rent_sample": 60
           }
         ]
       },
@@ -10875,30 +11041,30 @@
         "current": {
           "median_price_aed": 1275000,
           "median_price_per_sqm_aed": 14031,
-          "gross_rental_yield_pct": 6.31,
+          "gross_rental_yield_pct": 6.28,
           "annual_rent_per_sqm_aed": null,
           "sample_size": 51,
           "sale_sample": 51,
-          "rent_sample": 56
+          "rent_sample": 57
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": -0.04,
+            "gross_rental_yield_pp": -0.07,
             "sample_size_pct": 0
           },
           "30d": {
             "median_price_aed_pct": 2,
             "median_price_per_sqm_aed_pct": -3.44,
-            "gross_rental_yield_pp": 0.19,
-            "sample_size_pct": 18.6
+            "gross_rental_yield_pp": 0.16,
+            "sample_size_pct": 13.33
           },
           "90d": {
             "median_price_aed_pct": 11.43,
             "median_price_per_sqm_aed_pct": 2.63,
-            "gross_rental_yield_pp": -0.13,
+            "gross_rental_yield_pp": -0.16,
             "sample_size_pct": 131.82
           }
         },
@@ -11522,38 +11688,48 @@
             "sample_size": 51,
             "sale_sample": 51,
             "rent_sample": 56
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1275000,
+            "median_price_per_sqm_aed": 14031,
+            "gross_rental_yield_pct": 6.28,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 51,
+            "sale_sample": 51,
+            "rent_sample": 57
           }
         ]
       },
       "Al Thanyah Third": {
         "current": {
           "median_price_aed": 2000000,
-          "median_price_per_sqm_aed": 19633,
+          "median_price_per_sqm_aed": 19627,
           "gross_rental_yield_pct": 6.38,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 197,
-          "sale_sample": 197,
+          "sample_size": 200,
+          "sale_sample": 200,
           "rent_sample": 36
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0.06,
+            "median_price_per_sqm_aed_pct": 0.03,
             "gross_rental_yield_pp": -0.06,
-            "sample_size_pct": 2.07
+            "sample_size_pct": 3.63
           },
           "30d": {
             "median_price_aed_pct": -4.19,
-            "median_price_per_sqm_aed_pct": 0.52,
-            "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 27.92
+            "median_price_per_sqm_aed_pct": 0.2,
+            "gross_rental_yield_pp": 0.05,
+            "sample_size_pct": 25
           },
           "90d": {
-            "median_price_aed_pct": -0.99,
-            "median_price_per_sqm_aed_pct": 3.39,
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 3.35,
             "gross_rental_yield_pp": -0.14,
-            "sample_size_pct": 131.76
+            "sample_size_pct": 129.89
           }
         },
         "series": [
@@ -12176,38 +12352,48 @@
             "sample_size": 197,
             "sale_sample": 197,
             "rent_sample": 36
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2000000,
+            "median_price_per_sqm_aed": 19627,
+            "gross_rental_yield_pct": 6.38,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 200,
+            "sale_sample": 200,
+            "rent_sample": 36
           }
         ]
       },
       "Al Warsan First": {
         "current": {
           "median_price_aed": 480000,
-          "median_price_per_sqm_aed": 7952,
+          "median_price_per_sqm_aed": 7943,
           "gross_rental_yield_pct": 7.62,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 809,
-          "sale_sample": 809,
-          "rent_sample": 307
+          "sample_size": 819,
+          "sale_sample": 819,
+          "rent_sample": 308
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": -0.36,
-            "median_price_per_sqm_aed_pct": -0.18,
+            "median_price_per_sqm_aed_pct": -0.29,
             "gross_rental_yield_pp": 0.02,
-            "sample_size_pct": 1.89
+            "sample_size_pct": 3.15
           },
           "30d": {
-            "median_price_aed_pct": -1.03,
-            "median_price_per_sqm_aed_pct": -0.6,
+            "median_price_aed_pct": -0.96,
+            "median_price_per_sqm_aed_pct": -0.71,
             "gross_rental_yield_pp": -0.02,
-            "sample_size_pct": 19.32
+            "sample_size_pct": 18.7
           },
           "90d": {
-            "median_price_aed_pct": -6.24,
-            "median_price_per_sqm_aed_pct": -5.03,
+            "median_price_aed_pct": -6.12,
+            "median_price_per_sqm_aed_pct": -5.14,
             "gross_rental_yield_pp": 0.42,
-            "sample_size_pct": 110.68
+            "sample_size_pct": 111.63
           }
         },
         "series": [
@@ -12830,6 +13016,16 @@
             "sample_size": 809,
             "sale_sample": 809,
             "rent_sample": 307
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 480000,
+            "median_price_per_sqm_aed": 7943,
+            "gross_rental_yield_pct": 7.62,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 819,
+            "sale_sample": 819,
+            "rent_sample": 308
           }
         ]
       },
@@ -12852,16 +13048,16 @@
             "sample_size_pct": 1.91
           },
           "30d": {
-            "median_price_aed_pct": 2.95,
-            "median_price_per_sqm_aed_pct": -0.59,
-            "gross_rental_yield_pp": -0.1,
-            "sample_size_pct": 18.52
+            "median_price_aed_pct": 2.84,
+            "median_price_per_sqm_aed_pct": -0.16,
+            "gross_rental_yield_pp": -0.12,
+            "sample_size_pct": 16.36
           },
           "90d": {
-            "median_price_aed_pct": 3.06,
-            "median_price_per_sqm_aed_pct": 0.45,
-            "gross_rental_yield_pp": -0.02,
-            "sample_size_pct": 101.26
+            "median_price_aed_pct": 2.84,
+            "median_price_per_sqm_aed_pct": 0.06,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 98.76
           }
         },
         "series": [
@@ -13484,38 +13680,48 @@
             "sample_size": 320,
             "sale_sample": 320,
             "rent_sample": 21
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2914675,
+            "median_price_per_sqm_aed": 32726,
+            "gross_rental_yield_pct": 3.81,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 320,
+            "sale_sample": 320,
+            "rent_sample": 21
           }
         ]
       },
       "Al Yelayiss 2": {
         "current": {
           "median_price_aed": 1325000,
-          "median_price_per_sqm_aed": 14951,
-          "gross_rental_yield_pct": 6.41,
+          "median_price_per_sqm_aed": 14918,
+          "gross_rental_yield_pct": 6.42,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 522,
-          "sale_sample": 522,
+          "sample_size": 533,
+          "sale_sample": 533,
           "rent_sample": 24
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0.38,
-            "median_price_per_sqm_aed_pct": 0.04,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 2.76
+            "median_price_per_sqm_aed_pct": -0.18,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 4.92
           },
           "30d": {
-            "median_price_aed_pct": 1.15,
-            "median_price_per_sqm_aed_pct": 0.18,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 23.4
+            "median_price_aed_pct": 0.38,
+            "median_price_per_sqm_aed_pct": -0.18,
+            "gross_rental_yield_pp": -0.02,
+            "sample_size_pct": 23.38
           },
           "90d": {
-            "median_price_aed_pct": 2.32,
-            "median_price_per_sqm_aed_pct": 0.52,
-            "gross_rental_yield_pp": -0.09,
-            "sample_size_pct": 135.14
+            "median_price_aed_pct": 1.92,
+            "median_price_per_sqm_aed_pct": 0.3,
+            "gross_rental_yield_pp": -0.08,
+            "sample_size_pct": 129.74
           }
         },
         "series": [
@@ -14138,38 +14344,48 @@
             "sample_size": 522,
             "sale_sample": 522,
             "rent_sample": 24
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1325000,
+            "median_price_per_sqm_aed": 14918,
+            "gross_rental_yield_pct": 6.42,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 533,
+            "sale_sample": 533,
+            "rent_sample": 24
           }
         ]
       },
       "Burj Khalifa": {
         "current": {
-          "median_price_aed": 2865000,
-          "median_price_per_sqm_aed": 27832,
+          "median_price_aed": 2880000,
+          "median_price_per_sqm_aed": 27849,
           "gross_rental_yield_pct": 5.34,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 808,
-          "sale_sample": 808,
+          "sample_size": 819,
+          "sale_sample": 819,
           "rent_sample": 58
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.53,
-            "median_price_per_sqm_aed_pct": 0.07,
+            "median_price_aed_pct": 1.05,
+            "median_price_per_sqm_aed_pct": 0.13,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 2.67
+            "sample_size_pct": 4.07
           },
           "30d": {
-            "median_price_aed_pct": -2.35,
-            "median_price_per_sqm_aed_pct": -0.85,
-            "gross_rental_yield_pp": 0.14,
-            "sample_size_pct": 23.93
+            "median_price_aed_pct": -0.95,
+            "median_price_per_sqm_aed_pct": -0.4,
+            "gross_rental_yield_pp": 0.12,
+            "sample_size_pct": 24.09
           },
           "90d": {
-            "median_price_aed_pct": -4.5,
-            "median_price_per_sqm_aed_pct": 0.92,
+            "median_price_aed_pct": -4,
+            "median_price_per_sqm_aed_pct": 0.99,
             "gross_rental_yield_pp": 0.18,
-            "sample_size_pct": 116.62
+            "sample_size_pct": 118.4
           }
         },
         "series": [
@@ -14792,38 +15008,48 @@
             "sample_size": 808,
             "sale_sample": 808,
             "rent_sample": 58
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2880000,
+            "median_price_per_sqm_aed": 27849,
+            "gross_rental_yield_pct": 5.34,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 819,
+            "sale_sample": 819,
+            "rent_sample": 58
           }
         ]
       },
       "Business Bay": {
         "current": {
-          "median_price_aed": 1830000,
-          "median_price_per_sqm_aed": 23118,
+          "median_price_aed": 1824886,
+          "median_price_per_sqm_aed": 23114,
           "gross_rental_yield_pct": 4.95,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1737,
-          "sale_sample": 1737,
+          "sample_size": 1748,
+          "sale_sample": 1748,
           "rent_sample": 109
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 1.67,
-            "median_price_per_sqm_aed_pct": 0.35,
+            "median_price_aed_pct": 1.38,
+            "median_price_per_sqm_aed_pct": 0.33,
             "gross_rental_yield_pp": -0.02,
-            "sample_size_pct": 2.72
+            "sample_size_pct": 3.37
           },
           "30d": {
-            "median_price_aed_pct": 0.14,
-            "median_price_per_sqm_aed_pct": 2.23,
-            "gross_rental_yield_pp": -0.14,
-            "sample_size_pct": 23.02
+            "median_price_aed_pct": -0.39,
+            "median_price_per_sqm_aed_pct": 2.32,
+            "gross_rental_yield_pp": -0.15,
+            "sample_size_pct": 22.15
           },
           "90d": {
-            "median_price_aed_pct": 7.4,
-            "median_price_per_sqm_aed_pct": 0.58,
-            "gross_rental_yield_pp": 0.02,
-            "sample_size_pct": 124.13
+            "median_price_aed_pct": 6.54,
+            "median_price_per_sqm_aed_pct": 0.4,
+            "gross_rental_yield_pp": 0.03,
+            "sample_size_pct": 121.55
           }
         },
         "series": [
@@ -15446,38 +15672,48 @@
             "sample_size": 1737,
             "sale_sample": 1737,
             "rent_sample": 109
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1824886,
+            "median_price_per_sqm_aed": 23114,
+            "gross_rental_yield_pct": 4.95,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1748,
+            "sale_sample": 1748,
+            "rent_sample": 109
           }
         ]
       },
       "Dubai Investment Park First": {
         "current": {
-          "median_price_aed": 643091,
-          "median_price_per_sqm_aed": 10201,
-          "gross_rental_yield_pct": 8.14,
+          "median_price_aed": 643053,
+          "median_price_per_sqm_aed": 10205,
+          "gross_rental_yield_pct": 8.13,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 681,
-          "sale_sample": 681,
+          "sample_size": 682,
+          "sale_sample": 682,
           "rent_sample": 20
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 2.28,
-            "median_price_per_sqm_aed_pct": 0.04,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 3.81
+            "median_price_aed_pct": 2.27,
+            "median_price_per_sqm_aed_pct": 0.08,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 3.96
           },
           "30d": {
-            "median_price_aed_pct": 2.64,
-            "median_price_per_sqm_aed_pct": 0.69,
-            "gross_rental_yield_pp": -0.48,
-            "sample_size_pct": 15.23
+            "median_price_aed_pct": 2.14,
+            "median_price_per_sqm_aed_pct": 0.5,
+            "gross_rental_yield_pp": -0.47,
+            "sample_size_pct": 13.86
           },
           "90d": {
-            "median_price_aed_pct": 2.74,
-            "median_price_per_sqm_aed_pct": -0.88,
-            "gross_rental_yield_pp": -0.38,
-            "sample_size_pct": 114.83
+            "median_price_aed_pct": 2.68,
+            "median_price_per_sqm_aed_pct": -0.85,
+            "gross_rental_yield_pp": -0.39,
+            "sample_size_pct": 114.47
           }
         },
         "series": [
@@ -16100,6 +16336,16 @@
             "sample_size": 681,
             "sale_sample": 681,
             "rent_sample": 20
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 643053,
+            "median_price_per_sqm_aed": 10205,
+            "gross_rental_yield_pct": 8.13,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 682,
+            "sale_sample": 682,
+            "rent_sample": 20
           }
         ]
       },
@@ -16107,30 +16353,30 @@
         "current": {
           "median_price_aed": 1166400,
           "median_price_per_sqm_aed": 15191,
-          "gross_rental_yield_pct": 4.21,
+          "gross_rental_yield_pct": 4.75,
           "annual_rent_per_sqm_aed": null,
           "sample_size": 177,
           "sale_sample": 177,
-          "rent_sample": 7
+          "rent_sample": 8
         },
         "confidence": "Low",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0,
+            "gross_rental_yield_pp": 0.54,
             "sample_size_pct": 0
           },
           "30d": {
-            "median_price_aed_pct": 3.32,
-            "median_price_per_sqm_aed_pct": -0.31,
-            "gross_rental_yield_pp": 0.13,
-            "sample_size_pct": 14.94
+            "median_price_aed_pct": -0.16,
+            "median_price_per_sqm_aed_pct": -0.3,
+            "gross_rental_yield_pp": 0.67,
+            "sample_size_pct": 14.19
           },
           "90d": {
             "median_price_aed_pct": 14.67,
             "median_price_per_sqm_aed_pct": -0.18,
-            "gross_rental_yield_pp": 0.13,
+            "gross_rental_yield_pp": 0.67,
             "sample_size_pct": 98.88
           }
         },
@@ -16754,38 +17000,48 @@
             "sample_size": 177,
             "sale_sample": 177,
             "rent_sample": 7
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1166400,
+            "median_price_per_sqm_aed": 15191,
+            "gross_rental_yield_pct": 4.75,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 177,
+            "sale_sample": 177,
+            "rent_sample": 8
           }
         ]
       },
       "Hadaeq Sheikh Mohammed Bin Rashid": {
         "current": {
           "median_price_aed": 2100000,
-          "median_price_per_sqm_aed": 24417,
+          "median_price_per_sqm_aed": 24452,
           "gross_rental_yield_pct": 5.79,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 736,
-          "sale_sample": 736,
+          "sample_size": 746,
+          "sale_sample": 746,
           "rent_sample": 34
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": -0.07,
+            "median_price_per_sqm_aed_pct": 0.07,
             "gross_rental_yield_pp": 0.05,
-            "sample_size_pct": 2.51
+            "sample_size_pct": 3.9
           },
           "30d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": -0.28,
+            "median_price_per_sqm_aed_pct": -0.08,
             "gross_rental_yield_pp": 0.06,
-            "sample_size_pct": 18.14
+            "sample_size_pct": 18.41
           },
           "90d": {
-            "median_price_aed_pct": 4.48,
-            "median_price_per_sqm_aed_pct": 1.59,
-            "gross_rental_yield_pp": -0.12,
-            "sample_size_pct": 115.2
+            "median_price_aed_pct": 2.12,
+            "median_price_per_sqm_aed_pct": 0.53,
+            "gross_rental_yield_pp": -0.05,
+            "sample_size_pct": 104.95
           }
         },
         "series": [
@@ -17408,38 +17664,48 @@
             "sample_size": 736,
             "sale_sample": 736,
             "rent_sample": 34
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2100000,
+            "median_price_per_sqm_aed": 24452,
+            "gross_rental_yield_pct": 5.79,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 746,
+            "sale_sample": 746,
+            "rent_sample": 34
           }
         ]
       },
       "Jabal Ali First": {
         "current": {
-          "median_price_aed": 1556000,
-          "median_price_per_sqm_aed": 17039,
-          "gross_rental_yield_pct": 4.7,
+          "median_price_aed": 1549500,
+          "median_price_per_sqm_aed": 17001,
+          "gross_rental_yield_pct": 4.71,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 2109,
-          "sale_sample": 2109,
+          "sample_size": 2120,
+          "sale_sample": 2120,
           "rent_sample": 308
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -1.21,
-            "median_price_per_sqm_aed_pct": -0.75,
-            "gross_rental_yield_pp": 0.04,
-            "sample_size_pct": 3.13
+            "median_price_aed_pct": -1.62,
+            "median_price_per_sqm_aed_pct": -0.97,
+            "gross_rental_yield_pp": 0.05,
+            "sample_size_pct": 3.67
           },
           "30d": {
-            "median_price_aed_pct": -2.24,
-            "median_price_per_sqm_aed_pct": -2.05,
-            "gross_rental_yield_pp": 0.15,
-            "sample_size_pct": 17.95
+            "median_price_aed_pct": -2.43,
+            "median_price_per_sqm_aed_pct": -2.22,
+            "gross_rental_yield_pp": 0.16,
+            "sample_size_pct": 18.3
           },
           "90d": {
-            "median_price_aed_pct": 3.05,
-            "median_price_per_sqm_aed_pct": -0.38,
-            "gross_rental_yield_pp": 0.08,
-            "sample_size_pct": 105.96
+            "median_price_aed_pct": 2.25,
+            "median_price_per_sqm_aed_pct": -0.7,
+            "gross_rental_yield_pp": 0.1,
+            "sample_size_pct": 102.87
           }
         },
         "series": [
@@ -18062,38 +18328,48 @@
             "sample_size": 2109,
             "sale_sample": 2109,
             "rent_sample": 308
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1549500,
+            "median_price_per_sqm_aed": 17001,
+            "gross_rental_yield_pct": 4.71,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2120,
+            "sale_sample": 2120,
+            "rent_sample": 308
           }
         ]
       },
       "Jabal Ali Industrial Second": {
         "current": {
-          "median_price_aed": 732833,
-          "median_price_per_sqm_aed": 18563,
+          "median_price_aed": 732923,
+          "median_price_per_sqm_aed": 18570,
           "gross_rental_yield_pct": 6.22,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 2417,
-          "sale_sample": 2417,
+          "sample_size": 2423,
+          "sale_sample": 2423,
           "rent_sample": 5
         },
         "confidence": "Low",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.04,
-            "median_price_per_sqm_aed_pct": -0.03,
+            "median_price_aed_pct": 0.06,
+            "median_price_per_sqm_aed_pct": 0.01,
             "gross_rental_yield_pp": -0.22,
-            "sample_size_pct": 1.05
+            "sample_size_pct": 1.3
           },
           "30d": {
-            "median_price_aed_pct": 0.1,
-            "median_price_per_sqm_aed_pct": -0.25,
+            "median_price_aed_pct": 0.11,
+            "median_price_per_sqm_aed_pct": -0.21,
             "gross_rental_yield_pp": -0.2,
-            "sample_size_pct": 7.57
+            "sample_size_pct": 7.35
           },
           "90d": {
-            "median_price_aed_pct": 1.63,
-            "median_price_per_sqm_aed_pct": -0.34,
+            "median_price_aed_pct": 1.64,
+            "median_price_per_sqm_aed_pct": -0.31,
             "gross_rental_yield_pp": -0.2,
-            "sample_size_pct": 51.25
+            "sample_size_pct": 49.85
           }
         },
         "series": [
@@ -18716,6 +18992,16 @@
             "sample_size": 2417,
             "sale_sample": 2417,
             "rent_sample": 5
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 732923,
+            "median_price_per_sqm_aed": 18570,
+            "gross_rental_yield_pct": 6.22,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2423,
+            "sale_sample": 2423,
+            "rent_sample": 5
           }
         ]
       },
@@ -18725,9 +19011,9 @@
           "median_price_per_sqm_aed": 32432,
           "gross_rental_yield_pct": 3.36,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 54,
-          "sale_sample": 54,
-          "rent_sample": 16
+          "sample_size": 56,
+          "sale_sample": 56,
+          "rent_sample": 18
         },
         "confidence": "Medium",
         "changes": {
@@ -18735,19 +19021,19 @@
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 0
+            "sample_size_pct": 3.7
           },
           "30d": {
-            "median_price_aed_pct": -1.51,
-            "median_price_per_sqm_aed_pct": -2.72,
-            "gross_rental_yield_pp": 0.09,
-            "sample_size_pct": 28.57
+            "median_price_aed_pct": -0.94,
+            "median_price_per_sqm_aed_pct": -1.88,
+            "gross_rental_yield_pp": 0.07,
+            "sample_size_pct": 30.23
           },
           "90d": {
-            "median_price_aed_pct": -5.53,
-            "median_price_per_sqm_aed_pct": -5.21,
-            "gross_rental_yield_pp": 0.09,
-            "sample_size_pct": 107.69
+            "median_price_aed_pct": -0.94,
+            "median_price_per_sqm_aed_pct": -4.29,
+            "gross_rental_yield_pp": 0.06,
+            "sample_size_pct": 107.41
           }
         },
         "series": [
@@ -19370,38 +19656,48 @@
             "sample_size": 54,
             "sale_sample": 54,
             "rent_sample": 16
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3417500,
+            "median_price_per_sqm_aed": 32432,
+            "gross_rental_yield_pct": 3.36,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 56,
+            "sale_sample": 56,
+            "rent_sample": 18
           }
         ]
       },
       "Madinat Al Mataar": {
         "current": {
           "median_price_aed": 730000,
-          "median_price_per_sqm_aed": 18333,
-          "gross_rental_yield_pct": 5.05,
+          "median_price_per_sqm_aed": 18338,
+          "gross_rental_yield_pct": 5.04,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 6293,
-          "sale_sample": 6293,
+          "sample_size": 6316,
+          "sale_sample": 6316,
           "rent_sample": 74
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0.05,
-            "sample_size_pct": 0.82
+            "median_price_per_sqm_aed_pct": 0.03,
+            "gross_rental_yield_pp": 0.04,
+            "sample_size_pct": 1.19
           },
           "30d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": -0.24,
-            "gross_rental_yield_pp": 0.02,
-            "sample_size_pct": 5.18
+            "median_price_per_sqm_aed_pct": -0.22,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 5.21
           },
           "90d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": -1,
-            "gross_rental_yield_pp": 0.24,
-            "sample_size_pct": 37.37
+            "median_price_per_sqm_aed_pct": -0.98,
+            "gross_rental_yield_pp": 0.23,
+            "sample_size_pct": 36.3
           }
         },
         "series": [
@@ -20024,38 +20320,48 @@
             "sample_size": 6293,
             "sale_sample": 6293,
             "rent_sample": 74
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 730000,
+            "median_price_per_sqm_aed": 18338,
+            "gross_rental_yield_pct": 5.04,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 6316,
+            "sale_sample": 6316,
+            "rent_sample": 74
           }
         ]
       },
       "Marsa Dubai": {
         "current": {
-          "median_price_aed": 2544548,
-          "median_price_per_sqm_aed": 22771,
-          "gross_rental_yield_pct": 4.82,
+          "median_price_aed": 2529548,
+          "median_price_per_sqm_aed": 22633,
+          "gross_rental_yield_pct": 4.85,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1286,
-          "sale_sample": 1286,
-          "rent_sample": 146
+          "sample_size": 1303,
+          "sale_sample": 1303,
+          "rent_sample": 147
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.2,
-            "median_price_per_sqm_aed_pct": 0.03,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 3.13
+            "median_price_aed_pct": -0.39,
+            "median_price_per_sqm_aed_pct": -0.58,
+            "gross_rental_yield_pp": 0.03,
+            "sample_size_pct": 4.49
           },
           "30d": {
-            "median_price_aed_pct": 0.2,
-            "median_price_per_sqm_aed_pct": 0.03,
-            "gross_rental_yield_pp": 0.03,
-            "sample_size_pct": 22.13
+            "median_price_aed_pct": -0.39,
+            "median_price_per_sqm_aed_pct": -0.58,
+            "gross_rental_yield_pp": 0.06,
+            "sample_size_pct": 22.58
           },
           "90d": {
-            "median_price_aed_pct": 0.2,
-            "median_price_per_sqm_aed_pct": -6.51,
-            "gross_rental_yield_pp": 0.32,
-            "sample_size_pct": 100.31
+            "median_price_aed_pct": -0.39,
+            "median_price_per_sqm_aed_pct": -6.83,
+            "gross_rental_yield_pp": 0.34,
+            "sample_size_pct": 100.77
           }
         },
         "series": [
@@ -20678,38 +20984,48 @@
             "sample_size": 1286,
             "sale_sample": 1286,
             "rent_sample": 146
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2529548,
+            "median_price_per_sqm_aed": 22633,
+            "gross_rental_yield_pct": 4.85,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1303,
+            "sale_sample": 1303,
+            "rent_sample": 147
           }
         ]
       },
       "Me'Aisem First": {
         "current": {
-          "median_price_aed": 780122,
-          "median_price_per_sqm_aed": 15019,
+          "median_price_aed": 780020,
+          "median_price_per_sqm_aed": 15025,
           "gross_rental_yield_pct": 5.97,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 1110,
-          "sale_sample": 1110,
+          "sample_size": 1119,
+          "sale_sample": 1119,
           "rent_sample": 24
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.01,
-            "median_price_per_sqm_aed_pct": -0.04,
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 1.83
+            "sample_size_pct": 2.66
           },
           "30d": {
-            "median_price_aed_pct": -0.18,
-            "median_price_per_sqm_aed_pct": 0.39,
-            "gross_rental_yield_pp": -0.02,
-            "sample_size_pct": 21.84
+            "median_price_aed_pct": -0.04,
+            "median_price_per_sqm_aed_pct": 0.23,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 19.55
           },
           "90d": {
-            "median_price_aed_pct": -8.22,
-            "median_price_per_sqm_aed_pct": 2.98,
-            "gross_rental_yield_pp": -0.18,
-            "sample_size_pct": 91.71
+            "median_price_aed_pct": -8.23,
+            "median_price_per_sqm_aed_pct": 2.79,
+            "gross_rental_yield_pp": -0.16,
+            "sample_size_pct": 90.63
           }
         },
         "series": [
@@ -21332,38 +21648,48 @@
             "sample_size": 1110,
             "sale_sample": 1110,
             "rent_sample": 24
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 780020,
+            "median_price_per_sqm_aed": 15025,
+            "gross_rental_yield_pct": 5.97,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1119,
+            "sale_sample": 1119,
+            "rent_sample": 24
           }
         ]
       },
       "Mirdif": {
         "current": {
-          "median_price_aed": 1790000,
-          "median_price_per_sqm_aed": 12412,
-          "gross_rental_yield_pct": 4.62,
+          "median_price_aed": 1768141,
+          "median_price_per_sqm_aed": 12380,
+          "gross_rental_yield_pct": 4.63,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 60,
-          "sale_sample": 60,
+          "sample_size": 62,
+          "sale_sample": 62,
           "rent_sample": 447
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -1.1,
-            "median_price_per_sqm_aed_pct": -0.16,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 1.69
+            "median_price_aed_pct": -2.31,
+            "median_price_per_sqm_aed_pct": -0.42,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 5.08
           },
           "30d": {
-            "median_price_aed_pct": 0.1,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 25
+            "median_price_aed_pct": -1.12,
+            "median_price_per_sqm_aed_pct": -0.26,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 29.17
           },
           "90d": {
-            "median_price_aed_pct": -1.1,
-            "median_price_per_sqm_aed_pct": -11.03,
-            "gross_rental_yield_pp": 0.59,
-            "sample_size_pct": 93.55
+            "median_price_aed_pct": -2.31,
+            "median_price_per_sqm_aed_pct": -11.25,
+            "gross_rental_yield_pp": 0.6,
+            "sample_size_pct": 100
           }
         },
         "series": [
@@ -21985,6 +22311,16 @@
             "annual_rent_per_sqm_aed": null,
             "sample_size": 60,
             "sale_sample": 60,
+            "rent_sample": 447
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1768141,
+            "median_price_per_sqm_aed": 12380,
+            "gross_rental_yield_pct": 4.63,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 62,
+            "sale_sample": 62,
             "rent_sample": 447
           }
         ]
@@ -22640,38 +22976,48 @@
             "sample_size": 35,
             "sale_sample": 35,
             "rent_sample": 10
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1414000,
+            "median_price_per_sqm_aed": 11746,
+            "gross_rental_yield_pct": 5.78,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 35,
+            "sale_sample": 35,
+            "rent_sample": 10
           }
         ]
       },
       "Nad Al Shiba First": {
         "current": {
-          "median_price_aed": 1398500,
-          "median_price_per_sqm_aed": 36616,
+          "median_price_aed": 1398000,
+          "median_price_per_sqm_aed": 36617,
           "gross_rental_yield_pct": 2.57,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 670,
-          "sale_sample": 670,
+          "sample_size": 673,
+          "sale_sample": 673,
           "rent_sample": 22
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.25,
+            "median_price_aed_pct": 0.22,
             "median_price_per_sqm_aed_pct": 0.03,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 7.89
+            "sample_size_pct": 8.37
           },
           "30d": {
-            "median_price_aed_pct": 0.68,
-            "median_price_per_sqm_aed_pct": -0.16,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 27.86
+            "median_price_aed_pct": 0.58,
+            "median_price_per_sqm_aed_pct": -0.26,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 28.19
           },
           "90d": {
-            "median_price_aed_pct": 1.93,
+            "median_price_aed_pct": 1.73,
             "median_price_per_sqm_aed_pct": -0.46,
             "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 113.38
+            "sample_size_pct": 111.64
           }
         },
         "series": [
@@ -23294,38 +23640,48 @@
             "sample_size": 670,
             "sale_sample": 670,
             "rent_sample": 22
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1398000,
+            "median_price_per_sqm_aed": 36617,
+            "gross_rental_yield_pct": 2.57,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 673,
+            "sale_sample": 673,
+            "rent_sample": 22
           }
         ]
       },
       "Nadd Hessa": {
         "current": {
-          "median_price_aed": 923828,
-          "median_price_per_sqm_aed": 12116,
+          "median_price_aed": 916914,
+          "median_price_per_sqm_aed": 12112,
           "gross_rental_yield_pct": 6.26,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 573,
-          "sale_sample": 573,
+          "sample_size": 576,
+          "sale_sample": 576,
           "rent_sample": 113
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 1.52,
-            "median_price_per_sqm_aed_pct": 0.06,
+            "median_price_aed_pct": 0.76,
+            "median_price_per_sqm_aed_pct": 0.02,
             "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 1.42
+            "sample_size_pct": 1.95
           },
           "30d": {
-            "median_price_aed_pct": -1.72,
-            "median_price_per_sqm_aed_pct": -0.7,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 12.57
+            "median_price_aed_pct": -2.46,
+            "median_price_per_sqm_aed_pct": -0.79,
+            "gross_rental_yield_pp": -0.03,
+            "sample_size_pct": 12.94
           },
           "90d": {
-            "median_price_aed_pct": -1.19,
-            "median_price_per_sqm_aed_pct": -0.82,
-            "gross_rental_yield_pp": -0.03,
-            "sample_size_pct": 87.25
+            "median_price_aed_pct": -2.46,
+            "median_price_per_sqm_aed_pct": -1.12,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 85.21
           }
         },
         "series": [
@@ -23948,38 +24304,48 @@
             "sample_size": 573,
             "sale_sample": 573,
             "rent_sample": 113
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 916914,
+            "median_price_per_sqm_aed": 12112,
+            "gross_rental_yield_pct": 6.26,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 576,
+            "sale_sample": 576,
+            "rent_sample": 113
           }
         ]
       },
       "Palm Jumeirah": {
         "current": {
           "median_price_aed": 4999999,
-          "median_price_per_sqm_aed": 33540,
-          "gross_rental_yield_pct": 4.02,
+          "median_price_per_sqm_aed": 33483,
+          "gross_rental_yield_pct": 4.03,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 331,
-          "sale_sample": 331,
+          "sample_size": 336,
+          "sale_sample": 336,
           "rent_sample": 39
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": -2.91,
-            "median_price_per_sqm_aed_pct": -2.73,
-            "gross_rental_yield_pp": 0.11,
-            "sample_size_pct": 3.76
+            "median_price_per_sqm_aed_pct": -2.89,
+            "gross_rental_yield_pp": 0.12,
+            "sample_size_pct": 5.33
           },
           "30d": {
             "median_price_aed_pct": -7.15,
-            "median_price_per_sqm_aed_pct": -3.68,
-            "gross_rental_yield_pp": 0.15,
-            "sample_size_pct": 20.36
+            "median_price_per_sqm_aed_pct": -3.85,
+            "gross_rental_yield_pp": 0.16,
+            "sample_size_pct": 20.43
           },
           "90d": {
-            "median_price_aed_pct": -8.68,
-            "median_price_per_sqm_aed_pct": -2.73,
-            "gross_rental_yield_pp": 0.16,
-            "sample_size_pct": 138.13
+            "median_price_aed_pct": -8.88,
+            "median_price_per_sqm_aed_pct": -3.24,
+            "gross_rental_yield_pp": 0.18,
+            "sample_size_pct": 133.33
           }
         },
         "series": [
@@ -24602,38 +24968,48 @@
             "sample_size": 331,
             "sale_sample": 331,
             "rent_sample": 39
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4999999,
+            "median_price_per_sqm_aed": 33483,
+            "gross_rental_yield_pct": 4.03,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 336,
+            "sale_sample": 336,
+            "rent_sample": 39
           }
         ]
       },
       "Saih Shuaib 2": {
         "current": {
           "median_price_aed": 639000,
-          "median_price_per_sqm_aed": 15485,
+          "median_price_per_sqm_aed": 15489,
           "gross_rental_yield_pct": 6.09,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 397,
-          "sale_sample": 397,
+          "sample_size": 398,
+          "sale_sample": 398,
           "rent_sample": 5
         },
         "confidence": "Low",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0.58,
+            "median_price_per_sqm_aed_pct": 0.6,
             "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 1.53
+            "sample_size_pct": 1.79
           },
           "30d": {
-            "median_price_aed_pct": 2.41,
-            "median_price_per_sqm_aed_pct": 0.76,
+            "median_price_aed_pct": 1.97,
+            "median_price_per_sqm_aed_pct": 0.79,
             "gross_rental_yield_pp": -0.05,
-            "sample_size_pct": 17.11
+            "sample_size_pct": 16.37
           },
           "90d": {
-            "median_price_aed_pct": 6.68,
-            "median_price_per_sqm_aed_pct": 2.75,
-            "gross_rental_yield_pp": -0.17,
-            "sample_size_pct": 105.7
+            "median_price_aed_pct": 6.45,
+            "median_price_per_sqm_aed_pct": 2.3,
+            "gross_rental_yield_pp": -0.14,
+            "sample_size_pct": 95.1
           }
         },
         "series": [
@@ -25256,6 +25632,16 @@
             "sample_size": 397,
             "sale_sample": 397,
             "rent_sample": 5
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 639000,
+            "median_price_per_sqm_aed": 15489,
+            "gross_rental_yield_pct": 6.09,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 398,
+            "sale_sample": 398,
+            "rent_sample": 5
           }
         ]
       },
@@ -25267,7 +25653,7 @@
           "annual_rent_per_sqm_aed": null,
           "sample_size": 48,
           "sale_sample": 48,
-          "rent_sample": 45
+          "rent_sample": 47
         },
         "confidence": "Medium",
         "changes": {
@@ -25281,7 +25667,7 @@
             "median_price_aed_pct": 4.32,
             "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": 0.07,
-            "sample_size_pct": 20
+            "sample_size_pct": 14.29
           },
           "90d": {
             "median_price_aed_pct": 20.58,
@@ -25910,6 +26296,16 @@
             "sample_size": 48,
             "sale_sample": 48,
             "rent_sample": 45
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3473827,
+            "median_price_per_sqm_aed": 39345,
+            "gross_rental_yield_pct": 2.05,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 48,
+            "sale_sample": 48,
+            "rent_sample": 47
           }
         ]
       },
@@ -25919,8 +26315,8 @@
           "median_price_per_sqm_aed": 10799,
           "gross_rental_yield_pct": 6.39,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 499,
-          "sale_sample": 499,
+          "sample_size": 505,
+          "sale_sample": 505,
           "rent_sample": 18
         },
         "confidence": "Medium",
@@ -25929,19 +26325,19 @@
             "median_price_aed_pct": -0.04,
             "median_price_per_sqm_aed_pct": -0.25,
             "gross_rental_yield_pp": -0.28,
-            "sample_size_pct": 1.22
+            "sample_size_pct": 2.43
           },
           "30d": {
-            "median_price_aed_pct": -0.04,
+            "median_price_aed_pct": -0.02,
             "median_price_per_sqm_aed_pct": 0.33,
             "gross_rental_yield_pp": -0.4,
-            "sample_size_pct": 9.67
+            "sample_size_pct": 10.26
           },
           "90d": {
             "median_price_aed_pct": 0.01,
-            "median_price_per_sqm_aed_pct": -23.01,
-            "gross_rental_yield_pp": 1.04,
-            "sample_size_pct": 190.12
+            "median_price_per_sqm_aed_pct": -22.76,
+            "gross_rental_yield_pp": 1.02,
+            "sample_size_pct": 190.23
           }
         },
         "series": [
@@ -26564,6 +26960,16 @@
             "sample_size": 499,
             "sale_sample": 499,
             "rent_sample": 18
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 900080,
+            "median_price_per_sqm_aed": 10799,
+            "gross_rental_yield_pct": 6.39,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 505,
+            "sale_sample": 505,
+            "rent_sample": 18
           }
         ]
       },
@@ -26573,8 +26979,8 @@
           "median_price_per_sqm_aed": 15328,
           "gross_rental_yield_pct": 4.85,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 2267,
-          "sale_sample": 2267,
+          "sample_size": 2272,
+          "sale_sample": 2272,
           "rent_sample": 24
         },
         "confidence": "Medium",
@@ -26583,19 +26989,19 @@
             "median_price_aed_pct": 4.06,
             "median_price_per_sqm_aed_pct": 0.08,
             "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 4.33
+            "sample_size_pct": 4.56
           },
           "30d": {
-            "median_price_aed_pct": 14.55,
+            "median_price_aed_pct": 13.64,
             "median_price_per_sqm_aed_pct": 0.22,
             "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 17.64
+            "sample_size_pct": 16.45
           },
           "90d": {
-            "median_price_aed_pct": 35.87,
-            "median_price_per_sqm_aed_pct": 0.03,
-            "gross_rental_yield_pp": 0.11,
-            "sample_size_pct": 108.56
+            "median_price_aed_pct": 36.61,
+            "median_price_per_sqm_aed_pct": 0.25,
+            "gross_rental_yield_pp": 0.1,
+            "sample_size_pct": 100.18
           }
         },
         "series": [
@@ -27218,38 +27624,48 @@
             "sample_size": 2267,
             "sale_sample": 2267,
             "rent_sample": 24
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1000000,
+            "median_price_per_sqm_aed": 15328,
+            "gross_rental_yield_pct": 4.85,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2272,
+            "sale_sample": 2272,
+            "rent_sample": 24
           }
         ]
       },
       "Wadi Al Safa 4": {
         "current": {
-          "median_price_aed": 637000,
+          "median_price_aed": 637280,
           "median_price_per_sqm_aed": 18418,
           "gross_rental_yield_pct": null,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 2342,
-          "sale_sample": 2342,
+          "sample_size": 2344,
+          "sale_sample": 2344,
           "rent_sample": 0
         },
         "confidence": "Insufficient",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.31,
+            "median_price_aed_pct": 0.36,
             "median_price_per_sqm_aed_pct": -0.01,
             "gross_rental_yield_pp": null,
-            "sample_size_pct": 0.3
+            "sample_size_pct": 0.39
           },
           "30d": {
-            "median_price_aed_pct": 1.27,
-            "median_price_per_sqm_aed_pct": -0.01,
+            "median_price_aed_pct": 1.32,
+            "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": null,
-            "sample_size_pct": 2.76
+            "sample_size_pct": 2.58
           },
           "90d": {
-            "median_price_aed_pct": 3.41,
-            "median_price_per_sqm_aed_pct": -0.32,
+            "median_price_aed_pct": 3.29,
+            "median_price_per_sqm_aed_pct": -0.35,
             "gross_rental_yield_pp": null,
-            "sample_size_pct": 29.97
+            "sample_size_pct": 27.74
           }
         },
         "series": [
@@ -27872,38 +28288,48 @@
             "sample_size": 2342,
             "sale_sample": 2342,
             "rent_sample": 0
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 637280,
+            "median_price_per_sqm_aed": 18418,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2344,
+            "sale_sample": 2344,
+            "rent_sample": 0
           }
         ]
       },
       "Wadi Al Safa 5": {
         "current": {
           "median_price_aed": 843961,
-          "median_price_per_sqm_aed": 15265,
+          "median_price_per_sqm_aed": 15261,
           "gross_rental_yield_pct": 3.84,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 2160,
-          "sale_sample": 2160,
+          "sample_size": 2174,
+          "sale_sample": 2174,
           "rent_sample": 42
         },
         "confidence": "High",
         "changes": {
           "7d": {
             "median_price_aed_pct": -1.75,
-            "median_price_per_sqm_aed_pct": 0.07,
+            "median_price_per_sqm_aed_pct": 0.05,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 4.8
+            "sample_size_pct": 5.48
           },
           "30d": {
-            "median_price_aed_pct": -2.66,
-            "median_price_per_sqm_aed_pct": 1.38,
-            "gross_rental_yield_pp": -0.05,
-            "sample_size_pct": 23.08
+            "median_price_aed_pct": -1.75,
+            "median_price_per_sqm_aed_pct": 1.17,
+            "gross_rental_yield_pp": -0.04,
+            "sample_size_pct": 21.52
           },
           "90d": {
             "median_price_aed_pct": -7.1,
-            "median_price_per_sqm_aed_pct": 1.54,
-            "gross_rental_yield_pp": 0.17,
-            "sample_size_pct": 110.12
+            "median_price_per_sqm_aed_pct": 1.81,
+            "gross_rental_yield_pp": 0.15,
+            "sample_size_pct": 109.04
           }
         },
         "series": [
@@ -28526,38 +28952,48 @@
             "sample_size": 2160,
             "sale_sample": 2160,
             "rent_sample": 42
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 843961,
+            "median_price_per_sqm_aed": 15261,
+            "gross_rental_yield_pct": 3.84,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2174,
+            "sale_sample": 2174,
+            "rent_sample": 42
           }
         ]
       },
       "Wadi Al Safa 7": {
         "current": {
-          "median_price_aed": 855006,
-          "median_price_per_sqm_aed": 12251,
-          "gross_rental_yield_pct": 5.35,
+          "median_price_aed": 856550,
+          "median_price_per_sqm_aed": 12304,
+          "gross_rental_yield_pct": 5.32,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 46,
-          "sale_sample": 46,
+          "sample_size": 47,
+          "sale_sample": 47,
           "rent_sample": 25
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -0.18,
-            "median_price_per_sqm_aed_pct": 0.43,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 2.22
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 0.87,
+            "gross_rental_yield_pp": -0.03,
+            "sample_size_pct": 4.44
           },
           "30d": {
-            "median_price_aed_pct": -9.29,
-            "median_price_per_sqm_aed_pct": 0.49,
-            "gross_rental_yield_pp": -0.03,
-            "sample_size_pct": 21.05
+            "median_price_aed_pct": -2.8,
+            "median_price_per_sqm_aed_pct": 0.93,
+            "gross_rental_yield_pp": -0.06,
+            "sample_size_pct": 17.5
           },
           "90d": {
-            "median_price_aed_pct": 2.15,
-            "median_price_per_sqm_aed_pct": -3.15,
-            "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 253.85
+            "median_price_aed_pct": 3.39,
+            "median_price_per_sqm_aed_pct": -1.39,
+            "gross_rental_yield_pp": -0.09,
+            "sample_size_pct": 235.71
           }
         },
         "series": [
@@ -29180,38 +29616,48 @@
             "sample_size": 46,
             "sale_sample": 46,
             "rent_sample": 25
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 856550,
+            "median_price_per_sqm_aed": 12304,
+            "gross_rental_yield_pct": 5.32,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 47,
+            "sale_sample": 47,
+            "rent_sample": 25
           }
         ]
       },
       "Warsan Fourth": {
         "current": {
-          "median_price_aed": 822575,
-          "median_price_per_sqm_aed": 13195,
-          "gross_rental_yield_pct": 5.11,
+          "median_price_aed": 760145,
+          "median_price_per_sqm_aed": 12579,
+          "gross_rental_yield_pct": 5.36,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 626,
-          "sale_sample": 626,
+          "sample_size": 726,
+          "sale_sample": 726,
           "rent_sample": 32
         },
         "confidence": "High",
         "changes": {
           "7d": {
-            "median_price_aed_pct": -0.08,
-            "median_price_per_sqm_aed_pct": 0.68,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 3.13
+            "median_price_aed_pct": -7.66,
+            "median_price_per_sqm_aed_pct": -4.02,
+            "gross_rental_yield_pp": 0.21,
+            "sample_size_pct": 19.6
           },
           "30d": {
-            "median_price_aed_pct": 1.01,
-            "median_price_per_sqm_aed_pct": -0.45,
-            "gross_rental_yield_pp": 0.02,
-            "sample_size_pct": 23.96
+            "median_price_aed_pct": -7.01,
+            "median_price_per_sqm_aed_pct": -5.12,
+            "gross_rental_yield_pp": 0.27,
+            "sample_size_pct": 40.7
           },
           "90d": {
-            "median_price_aed_pct": -0.02,
-            "median_price_per_sqm_aed_pct": -0.21,
-            "gross_rental_yield_pp": 0.29,
-            "sample_size_pct": 135.34
+            "median_price_aed_pct": -7.27,
+            "median_price_per_sqm_aed_pct": -5.27,
+            "gross_rental_yield_pp": 0.56,
+            "sample_size_pct": 164
           }
         },
         "series": [
@@ -29834,6 +30280,16 @@
             "sample_size": 626,
             "sale_sample": 626,
             "rent_sample": 32
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 760145,
+            "median_price_per_sqm_aed": 12579,
+            "gross_rental_yield_pct": 5.36,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 726,
+            "sale_sample": 726,
+            "rent_sample": 32
           }
         ]
       },
@@ -30448,6 +30904,16 @@
             "sample_size": 16,
             "sale_sample": 16,
             "rent_sample": 37
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4350000,
+            "median_price_per_sqm_aed": 23688,
+            "gross_rental_yield_pct": 3.9,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 16,
+            "sale_sample": 16,
+            "rent_sample": 37
           }
         ]
       },
@@ -31042,32 +31508,42 @@
             "sample_size": 17,
             "sale_sample": 17,
             "rent_sample": 19
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2550000,
+            "median_price_per_sqm_aed": 13979,
+            "gross_rental_yield_pct": 6.96,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 17,
+            "sale_sample": 17,
+            "rent_sample": 19
           }
         ]
       },
       "Zaabeel Second": {
         "current": {
-          "median_price_aed": 3625000,
-          "median_price_per_sqm_aed": 33654,
+          "median_price_aed": 3550000,
+          "median_price_per_sqm_aed": 33632,
           "gross_rental_yield_pct": 5.28,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 140,
-          "sale_sample": 140,
+          "sample_size": 141,
+          "sale_sample": 141,
           "rent_sample": 5
         },
         "confidence": "Low",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 2.11,
-            "median_price_per_sqm_aed_pct": -0.07,
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": -0.13,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 5.26
+            "sample_size_pct": 6.02
           },
           "30d": {
-            "median_price_aed_pct": 3.57,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_aed_pct": 1.43,
+            "median_price_per_sqm_aed_pct": -0.07,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 9.38
+            "sample_size_pct": 10.16
           },
           "90d": {
             "median_price_aed_pct": null,
@@ -31546,6 +32022,16 @@
             "sample_size": 140,
             "sale_sample": 140,
             "rent_sample": 5
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3550000,
+            "median_price_per_sqm_aed": 33632,
+            "gross_rental_yield_pct": 5.28,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 141,
+            "sale_sample": 141,
+            "rent_sample": 5
           }
         ]
       },
@@ -32020,6 +32506,16 @@
             "sample_size": 6,
             "sale_sample": 6,
             "rent_sample": 6
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1187500,
+            "median_price_per_sqm_aed": 8487,
+            "gross_rental_yield_pct": 7.37,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 6,
+            "sale_sample": 6,
+            "rent_sample": 6
           }
         ]
       },
@@ -32067,6 +32563,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 700000,
+            "median_price_per_sqm_aed": 8023,
+            "gross_rental_yield_pct": 6.86,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 5,
+            "sale_sample": 5,
+            "rent_sample": 13
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 700000,
             "median_price_per_sqm_aed": 8023,
             "gross_rental_yield_pct": 6.86,
@@ -32730,6 +33236,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -33384,38 +33900,48 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
       "Al Barsha South Fourth": {
         "current": {
-          "median_price_aed": 3122500,
-          "median_price_per_sqm_aed": 17661,
-          "gross_rental_yield_pct": 3.96,
+          "median_price_aed": 3100000,
+          "median_price_per_sqm_aed": 17584,
+          "gross_rental_yield_pct": 3.98,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 66,
-          "sale_sample": 66,
+          "sample_size": 67,
+          "sale_sample": 67,
           "rent_sample": 12
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 0
+            "median_price_aed_pct": -0.72,
+            "median_price_per_sqm_aed_pct": -0.44,
+            "gross_rental_yield_pp": 0.02,
+            "sample_size_pct": 1.52
           },
           "30d": {
-            "median_price_aed_pct": 3.22,
-            "median_price_per_sqm_aed_pct": 1.08,
-            "gross_rental_yield_pp": -0.13,
-            "sample_size_pct": 22.22
+            "median_price_aed_pct": 2.48,
+            "median_price_per_sqm_aed_pct": 0.64,
+            "gross_rental_yield_pp": -0.11,
+            "sample_size_pct": 24.07
           },
           "90d": {
-            "median_price_aed_pct": 5.31,
-            "median_price_per_sqm_aed_pct": 3.77,
-            "gross_rental_yield_pp": 0.06,
-            "sample_size_pct": 106.25
+            "median_price_aed_pct": 4.55,
+            "median_price_per_sqm_aed_pct": 3.32,
+            "gross_rental_yield_pp": 0.08,
+            "sample_size_pct": 109.38
           }
         },
         "series": [
@@ -34037,6 +34563,16 @@
             "annual_rent_per_sqm_aed": null,
             "sample_size": 66,
             "sale_sample": 66,
+            "rent_sample": 12
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3100000,
+            "median_price_per_sqm_aed": 17584,
+            "gross_rental_yield_pct": 3.98,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 67,
+            "sale_sample": 67,
             "rent_sample": 12
           }
         ]
@@ -34692,6 +35228,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": 3
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 3
           }
         ]
       },
@@ -34703,7 +35249,7 @@
           "annual_rent_per_sqm_aed": null,
           "sample_size": 0,
           "sale_sample": 0,
-          "rent_sample": 0
+          "rent_sample": null
         },
         "confidence": "Insufficient",
         "changes": {
@@ -35346,6 +35892,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": 0
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -36000,6 +36556,16 @@
             "sample_size": 2,
             "sale_sample": 2,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4084000,
+            "median_price_per_sqm_aed": 5747,
+            "gross_rental_yield_pct": 1.6,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2,
+            "sale_sample": 2,
+            "rent_sample": null
           }
         ]
       },
@@ -36022,16 +36588,16 @@
             "sample_size_pct": 0.64
           },
           "30d": {
-            "median_price_aed_pct": -0.85,
+            "median_price_aed_pct": -1.61,
             "median_price_per_sqm_aed_pct": -0.3,
             "gross_rental_yield_pp": -0.78,
-            "sample_size_pct": 8.22
+            "sample_size_pct": 7.48
           },
           "90d": {
             "median_price_aed_pct": -20.24,
-            "median_price_per_sqm_aed_pct": -0.3,
+            "median_price_per_sqm_aed_pct": -1.05,
             "gross_rental_yield_pp": null,
-            "sample_size_pct": 122.54
+            "sample_size_pct": 116.44
           }
         },
         "series": [
@@ -36647,6 +37213,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 1738586,
+            "median_price_per_sqm_aed": 15765,
+            "gross_rental_yield_pct": 6.32,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 158,
+            "sale_sample": 158,
+            "rent_sample": 3
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 1738586,
             "median_price_per_sqm_aed": 15765,
             "gross_rental_yield_pct": 6.32,
@@ -37308,38 +37884,48 @@
             "sample_size": 20,
             "sale_sample": 20,
             "rent_sample": 2
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 7154000,
+            "median_price_per_sqm_aed": 17014,
+            "gross_rental_yield_pct": 3.73,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 20,
+            "sale_sample": 20,
+            "rent_sample": 2
           }
         ]
       },
       "Al Hebiah Fourth": {
         "current": {
-          "median_price_aed": 4325000,
-          "median_price_per_sqm_aed": 24606,
+          "median_price_aed": 4300000,
+          "median_price_per_sqm_aed": 24644,
           "gross_rental_yield_pct": 4.95,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 72,
-          "sale_sample": 72,
+          "sample_size": 73,
+          "sale_sample": 73,
           "rent_sample": 14
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_aed_pct": -0.58,
+            "median_price_per_sqm_aed_pct": 0.15,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 2.86
+            "sample_size_pct": 4.29
           },
           "30d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 1.18,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 16.13
+            "median_price_aed_pct": -1.15,
+            "median_price_per_sqm_aed_pct": 0.31,
+            "gross_rental_yield_pp": 0.01,
+            "sample_size_pct": 15.87
           },
           "90d": {
-            "median_price_aed_pct": 1.76,
-            "median_price_per_sqm_aed_pct": 2.45,
-            "gross_rental_yield_pp": -0.13,
-            "sample_size_pct": 80
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 2.41,
+            "gross_rental_yield_pp": -0.12,
+            "sample_size_pct": 78.05
           }
         },
         "series": [
@@ -37961,6 +38547,16 @@
             "annual_rent_per_sqm_aed": null,
             "sample_size": 72,
             "sale_sample": 72,
+            "rent_sample": 14
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4300000,
+            "median_price_per_sqm_aed": 24644,
+            "gross_rental_yield_pct": 4.95,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 73,
+            "sale_sample": 73,
             "rent_sample": 14
           }
         ]
@@ -38609,6 +39205,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 0
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -39270,6 +39876,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": 7
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 7
           }
         ]
       },
@@ -39917,6 +40533,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 0
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -40578,6 +41204,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -41225,6 +41861,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 6900000,
+            "median_price_per_sqm_aed": 34131,
+            "gross_rental_yield_pct": 4.04,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1,
+            "sale_sample": 1,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 6900000,
             "median_price_per_sqm_aed": 34131,
             "gross_rental_yield_pct": 4.04,
@@ -41886,6 +42532,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -42533,6 +43189,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 5500000,
+            "median_price_per_sqm_aed": 29304,
+            "gross_rental_yield_pct": 2.01,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1,
+            "sale_sample": 1,
+            "rent_sample": 15
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 5500000,
             "median_price_per_sqm_aed": 29304,
             "gross_rental_yield_pct": 2.01,
@@ -43194,38 +43860,48 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
       "Al Thanyah Third": {
         "current": {
-          "median_price_aed": 6775000,
-          "median_price_per_sqm_aed": 25315,
+          "median_price_aed": 6800000,
+          "median_price_per_sqm_aed": 25282,
           "gross_rental_yield_pct": 4.2,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 16,
-          "sale_sample": 16,
+          "sample_size": 17,
+          "sale_sample": 17,
           "rent_sample": 5
         },
         "confidence": "Low",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_aed_pct": 0.37,
+            "median_price_per_sqm_aed_pct": -0.13,
             "gross_rental_yield_pp": -1.05,
-            "sample_size_pct": 0
+            "sample_size_pct": 6.25
           },
           "30d": {
-            "median_price_aed_pct": -0.37,
-            "median_price_per_sqm_aed_pct": 0.13,
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 0,
             "gross_rental_yield_pp": -1.06,
-            "sample_size_pct": 6.67
+            "sample_size_pct": 13.33
           },
           "90d": {
-            "median_price_aed_pct": -2.17,
-            "median_price_per_sqm_aed_pct": -1.29,
+            "median_price_aed_pct": -1.81,
+            "median_price_per_sqm_aed_pct": -1.42,
             "gross_rental_yield_pp": -0.98,
-            "sample_size_pct": 60
+            "sample_size_pct": 70
           }
         },
         "series": [
@@ -43847,6 +44523,16 @@
             "annual_rent_per_sqm_aed": null,
             "sample_size": 16,
             "sale_sample": 16,
+            "rent_sample": 5
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 6800000,
+            "median_price_per_sqm_aed": 25282,
+            "gross_rental_yield_pct": 4.2,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 17,
+            "sale_sample": 17,
             "rent_sample": 5
           }
         ]
@@ -44495,6 +45181,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -45156,6 +45852,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -45163,31 +45869,31 @@
         "current": {
           "median_price_aed": 2912500,
           "median_price_per_sqm_aed": 14442,
-          "gross_rental_yield_pct": 5.03,
+          "gross_rental_yield_pct": 4.98,
           "annual_rent_per_sqm_aed": null,
           "sample_size": 106,
           "sale_sample": 106,
-          "rent_sample": 18
+          "rent_sample": 19
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": -1.27,
             "median_price_per_sqm_aed_pct": 0.02,
-            "gross_rental_yield_pp": 0,
+            "gross_rental_yield_pp": -0.05,
             "sample_size_pct": 2.91
           },
           "30d": {
             "median_price_aed_pct": 0.43,
-            "median_price_per_sqm_aed_pct": 0.22,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 24.71
-          },
-          "90d": {
-            "median_price_aed_pct": 2.01,
             "median_price_per_sqm_aed_pct": 0.12,
             "gross_rental_yield_pp": -0.05,
-            "sample_size_pct": 120.83
+            "sample_size_pct": 20.45
+          },
+          "90d": {
+            "median_price_aed_pct": 1.84,
+            "median_price_per_sqm_aed_pct": 0.02,
+            "gross_rental_yield_pp": -0.1,
+            "sample_size_pct": 116.33
           }
         },
         "series": [
@@ -45810,6 +46516,16 @@
             "sample_size": 106,
             "sale_sample": 106,
             "rent_sample": 18
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 2912500,
+            "median_price_per_sqm_aed": 14442,
+            "gross_rental_yield_pct": 4.98,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 106,
+            "sale_sample": 106,
+            "rent_sample": 19
           }
         ]
       },
@@ -46457,6 +47173,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -47118,6 +47844,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -47127,8 +47863,8 @@
           "median_price_per_sqm_aed": 12879,
           "gross_rental_yield_pct": 3.7,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 567,
-          "sale_sample": 567,
+          "sample_size": 569,
+          "sale_sample": 569,
           "rent_sample": null
         },
         "confidence": "Medium",
@@ -47137,19 +47873,19 @@
             "median_price_aed_pct": -0.27,
             "median_price_per_sqm_aed_pct": -0.62,
             "gross_rental_yield_pp": 0.02,
-            "sample_size_pct": 5.19
+            "sample_size_pct": 5.57
           },
           "30d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": -0.12,
+            "median_price_per_sqm_aed_pct": -0.16,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 17.63
+            "sample_size_pct": 17.81
           },
           "90d": {
             "median_price_aed_pct": -2.82,
             "median_price_per_sqm_aed_pct": 0.08,
             "gross_rental_yield_pp": 0.5,
-            "sample_size_pct": 126.8
+            "sample_size_pct": 125.79
           }
         },
         "series": [
@@ -47772,6 +48508,16 @@
             "sample_size": 567,
             "sale_sample": 567,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1377087,
+            "median_price_per_sqm_aed": 12879,
+            "gross_rental_yield_pct": 3.7,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 569,
+            "sale_sample": 569,
+            "rent_sample": null
           }
         ]
       },
@@ -47783,9 +48529,9 @@
           "annual_rent_per_sqm_aed": null,
           "sample_size": 52,
           "sale_sample": 52,
-          "rent_sample": null
+          "rent_sample": 0
         },
-        "confidence": "Low",
+        "confidence": "Insufficient",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
@@ -48426,38 +49172,48 @@
             "sample_size": 52,
             "sale_sample": 52,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3478388,
+            "median_price_per_sqm_aed": 17946,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 52,
+            "sale_sample": 52,
+            "rent_sample": 0
           }
         ]
       },
       "Hadaeq Sheikh Mohammed Bin Rashid": {
         "current": {
-          "median_price_aed": 5300000,
-          "median_price_per_sqm_aed": 22894,
-          "gross_rental_yield_pct": 5.64,
+          "median_price_aed": 5250000,
+          "median_price_per_sqm_aed": 23271,
+          "gross_rental_yield_pct": 5.54,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 61,
-          "sale_sample": 61,
-          "rent_sample": 26
+          "sample_size": 62,
+          "sale_sample": 62,
+          "rent_sample": 27
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0.95,
-            "median_price_per_sqm_aed_pct": -1.62,
-            "gross_rental_yield_pp": 0.07,
-            "sample_size_pct": 5.17
+            "median_price_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": 0,
+            "gross_rental_yield_pp": -0.03,
+            "sample_size_pct": 6.9
           },
           "30d": {
-            "median_price_aed_pct": 2.12,
-            "median_price_per_sqm_aed_pct": -1.62,
-            "gross_rental_yield_pp": 0.07,
-            "sample_size_pct": 38.64
+            "median_price_aed_pct": 1.35,
+            "median_price_per_sqm_aed_pct": -1.59,
+            "gross_rental_yield_pp": 0.06,
+            "sample_size_pct": 37.78
           },
           "90d": {
-            "median_price_aed_pct": 4.14,
-            "median_price_per_sqm_aed_pct": -5.65,
-            "gross_rental_yield_pp": 0.3,
-            "sample_size_pct": 117.86
+            "median_price_aed_pct": 5.02,
+            "median_price_per_sqm_aed_pct": -5.03,
+            "gross_rental_yield_pp": 0.25,
+            "sample_size_pct": 113.79
           }
         },
         "series": [
@@ -49080,38 +49836,48 @@
             "sample_size": 61,
             "sale_sample": 61,
             "rent_sample": 26
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 5250000,
+            "median_price_per_sqm_aed": 23271,
+            "gross_rental_yield_pct": 5.54,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 62,
+            "sale_sample": 62,
+            "rent_sample": 27
           }
         ]
       },
       "Jabal Ali First": {
         "current": {
           "median_price_aed": 3750000,
-          "median_price_per_sqm_aed": 18387,
-          "gross_rental_yield_pct": 0.37,
+          "median_price_per_sqm_aed": 18516,
+          "gross_rental_yield_pct": 0.73,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 34,
-          "sale_sample": 34,
-          "rent_sample": 42
+          "sample_size": 36,
+          "sale_sample": 36,
+          "rent_sample": 43
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": -0.37,
-            "sample_size_pct": 0
+            "median_price_per_sqm_aed_pct": 0.7,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 5.88
           },
           "30d": {
             "median_price_aed_pct": 2.88,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": -0.37,
-            "sample_size_pct": 13.33
+            "median_price_per_sqm_aed_pct": 0.7,
+            "gross_rental_yield_pp": -0.01,
+            "sample_size_pct": 20
           },
           "90d": {
             "median_price_aed_pct": 6.38,
-            "median_price_per_sqm_aed_pct": -1.94,
-            "gross_rental_yield_pp": -1.14,
-            "sample_size_pct": 88.89
+            "median_price_per_sqm_aed_pct": -1.25,
+            "gross_rental_yield_pp": -0.78,
+            "sample_size_pct": 100
           }
         },
         "series": [
@@ -49734,6 +50500,16 @@
             "sample_size": 34,
             "sale_sample": 34,
             "rent_sample": 42
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3750000,
+            "median_price_per_sqm_aed": 18516,
+            "gross_rental_yield_pct": 0.73,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 36,
+            "sale_sample": 36,
+            "rent_sample": 43
           }
         ]
       },
@@ -50381,6 +51157,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -51042,6 +51828,16 @@
             "sample_size": 3,
             "sale_sample": 3,
             "rent_sample": 13
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 30041250,
+            "median_price_per_sqm_aed": 38216,
+            "gross_rental_yield_pct": 1.88,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 3,
+            "sale_sample": 3,
+            "rent_sample": 13
           }
         ]
       },
@@ -51049,31 +51845,31 @@
         "current": {
           "median_price_aed": 4850000,
           "median_price_per_sqm_aed": 14867,
-          "gross_rental_yield_pct": 4.31,
+          "gross_rental_yield_pct": 4.27,
           "annual_rent_per_sqm_aed": null,
           "sample_size": 468,
           "sale_sample": 468,
-          "rent_sample": 7
+          "rent_sample": 8
         },
         "confidence": "Low",
         "changes": {
           "7d": {
             "median_price_aed_pct": 0,
             "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0,
+            "gross_rental_yield_pp": -0.04,
             "sample_size_pct": 0.86
           },
           "30d": {
-            "median_price_aed_pct": 0.94,
-            "median_price_per_sqm_aed_pct": -0.2,
-            "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 12.23
+            "median_price_aed_pct": 0.99,
+            "median_price_per_sqm_aed_pct": -0.16,
+            "gross_rental_yield_pp": -0.03,
+            "sample_size_pct": 11.96
           },
           "90d": {
-            "median_price_aed_pct": 1.73,
+            "median_price_aed_pct": 1.36,
             "median_price_per_sqm_aed_pct": 0.09,
-            "gross_rental_yield_pp": -0.57,
-            "sample_size_pct": 82.81
+            "gross_rental_yield_pp": -0.61,
+            "sample_size_pct": 79.31
           }
         },
         "series": [
@@ -51696,6 +52492,16 @@
             "sample_size": 468,
             "sale_sample": 468,
             "rent_sample": 7
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4850000,
+            "median_price_per_sqm_aed": 14867,
+            "gross_rental_yield_pct": 4.27,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 468,
+            "sale_sample": 468,
+            "rent_sample": 8
           }
         ]
       },
@@ -52343,6 +53149,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -53004,6 +53820,16 @@
             "sample_size": 11,
             "sale_sample": 11,
             "rent_sample": 4
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 6900000,
+            "median_price_per_sqm_aed": 30525,
+            "gross_rental_yield_pct": 3.57,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 11,
+            "sale_sample": 11,
+            "rent_sample": 4
           }
         ]
       },
@@ -53651,6 +54477,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 4800000,
+            "median_price_per_sqm_aed": 16478,
+            "gross_rental_yield_pct": 2.56,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 3,
+            "sale_sample": 3,
+            "rent_sample": 101
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 4800000,
             "median_price_per_sqm_aed": 16478,
             "gross_rental_yield_pct": 2.56,
@@ -54312,6 +55148,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -54335,9 +55181,9 @@
           },
           "30d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
+            "median_price_per_sqm_aed_pct": -0.07,
             "gross_rental_yield_pp": 0.72,
-            "sample_size_pct": 9.3
+            "sample_size_pct": 6.82
           },
           "90d": {
             "median_price_aed_pct": 1.85,
@@ -54959,6 +55805,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 5500000,
+            "median_price_per_sqm_aed": 24310,
+            "gross_rental_yield_pct": 3.2,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 47,
+            "sale_sample": 47,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 5500000,
             "median_price_per_sqm_aed": 24310,
             "gross_rental_yield_pct": 3.2,
@@ -55620,6 +56476,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -56267,6 +57133,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": 143500000,
+            "median_price_per_sqm_aed": 85409,
+            "gross_rental_yield_pct": 2.26,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 2,
+            "sale_sample": 2,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": 143500000,
             "median_price_per_sqm_aed": 85409,
             "gross_rental_yield_pct": 2.26,
@@ -56928,6 +57804,16 @@
             "sample_size": 16,
             "sale_sample": 16,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1225000,
+            "median_price_per_sqm_aed": 9384,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 16,
+            "sale_sample": 16,
+            "rent_sample": null
           }
         ]
       },
@@ -57575,6 +58461,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
@@ -58236,6 +59132,16 @@
             "sample_size": 24,
             "sale_sample": 24,
             "rent_sample": 2
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1300000,
+            "median_price_per_sqm_aed": 14342,
+            "gross_rental_yield_pct": 2.92,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 24,
+            "sale_sample": 24,
+            "rent_sample": 2
           }
         ]
       },
@@ -58245,8 +59151,8 @@
           "median_price_per_sqm_aed": 24395,
           "gross_rental_yield_pct": 2.7,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 211,
-          "sale_sample": 211,
+          "sample_size": 215,
+          "sale_sample": 215,
           "rent_sample": 9
         },
         "confidence": "Low",
@@ -58255,19 +59161,19 @@
             "median_price_aed_pct": -2.37,
             "median_price_per_sqm_aed_pct": -0.01,
             "gross_rental_yield_pp": 0,
-            "sample_size_pct": 6.03
+            "sample_size_pct": 8.04
           },
           "30d": {
-            "median_price_aed_pct": 1.46,
-            "median_price_per_sqm_aed_pct": -3.57,
+            "median_price_aed_pct": 1.39,
+            "median_price_per_sqm_aed_pct": -3.55,
             "gross_rental_yield_pp": 0.09,
-            "sample_size_pct": 22.67
+            "sample_size_pct": 21.47
           },
           "90d": {
             "median_price_aed_pct": 1.39,
             "median_price_per_sqm_aed_pct": -0.01,
             "gross_rental_yield_pp": -0.06,
-            "sample_size_pct": 131.87
+            "sample_size_pct": 136.26
           }
         },
         "series": [
@@ -58890,38 +59796,48 @@
             "sample_size": 211,
             "sale_sample": 211,
             "rent_sample": 9
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3300000,
+            "median_price_per_sqm_aed": 24395,
+            "gross_rental_yield_pct": 2.7,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 215,
+            "sale_sample": 215,
+            "rent_sample": 9
           }
         ]
       },
       "Wadi Al Safa 4": {
         "current": {
-          "median_price_aed": 4250000,
-          "median_price_per_sqm_aed": 15554,
-          "gross_rental_yield_pct": 5.05,
+          "median_price_aed": 4200000,
+          "median_price_per_sqm_aed": 15500,
+          "gross_rental_yield_pct": 5.07,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 23,
-          "sale_sample": 23,
+          "sample_size": 24,
+          "sale_sample": 24,
           "rent_sample": 2
         },
         "confidence": "Insufficient",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 0
+            "median_price_aed_pct": -1.18,
+            "median_price_per_sqm_aed_pct": -0.35,
+            "gross_rental_yield_pp": 0.02,
+            "sample_size_pct": 4.35
           },
           "30d": {
             "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0.7,
-            "gross_rental_yield_pp": -0.04,
-            "sample_size_pct": 21.05
+            "median_price_per_sqm_aed_pct": 0,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 20
           },
           "90d": {
-            "median_price_aed_pct": 3.16,
-            "median_price_per_sqm_aed_pct": 1.27,
-            "gross_rental_yield_pp": -0.06,
-            "sample_size_pct": 64.29
+            "median_price_aed_pct": 1.94,
+            "median_price_per_sqm_aed_pct": 0.92,
+            "gross_rental_yield_pp": -0.04,
+            "sample_size_pct": 71.43
           }
         },
         "series": [
@@ -59544,38 +60460,48 @@
             "sample_size": 23,
             "sale_sample": 23,
             "rent_sample": 2
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 4200000,
+            "median_price_per_sqm_aed": 15500,
+            "gross_rental_yield_pct": 5.07,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 24,
+            "sale_sample": 24,
+            "rent_sample": 2
           }
         ]
       },
       "Wadi Al Safa 5": {
         "current": {
-          "median_price_aed": 3171961,
-          "median_price_per_sqm_aed": 16348,
-          "gross_rental_yield_pct": 5.62,
+          "median_price_aed": 3170000,
+          "median_price_per_sqm_aed": 16329,
+          "gross_rental_yield_pct": 5.63,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 364,
-          "sale_sample": 364,
+          "sample_size": 370,
+          "sale_sample": 370,
           "rent_sample": 23
         },
         "confidence": "Medium",
         "changes": {
           "7d": {
-            "median_price_aed_pct": 0,
-            "median_price_per_sqm_aed_pct": 0.2,
-            "gross_rental_yield_pp": -0.01,
-            "sample_size_pct": 4
+            "median_price_aed_pct": -0.06,
+            "median_price_per_sqm_aed_pct": 0.08,
+            "gross_rental_yield_pp": 0,
+            "sample_size_pct": 5.71
           },
           "30d": {
-            "median_price_aed_pct": -0.88,
-            "median_price_per_sqm_aed_pct": 0.39,
-            "gross_rental_yield_pp": 0.01,
-            "sample_size_pct": 18.95
+            "median_price_aed_pct": -0.94,
+            "median_price_per_sqm_aed_pct": 0.33,
+            "gross_rental_yield_pp": 0.02,
+            "sample_size_pct": 18.97
           },
           "90d": {
-            "median_price_aed_pct": -2.4,
-            "median_price_per_sqm_aed_pct": 0.7,
-            "gross_rental_yield_pp": 0,
-            "sample_size_pct": 128.93
+            "median_price_aed_pct": -1.71,
+            "median_price_per_sqm_aed_pct": 0.29,
+            "gross_rental_yield_pp": 0.02,
+            "sample_size_pct": 131.25
           }
         },
         "series": [
@@ -60198,17 +61124,27 @@
             "sample_size": 364,
             "sale_sample": 364,
             "rent_sample": 23
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 3170000,
+            "median_price_per_sqm_aed": 16329,
+            "gross_rental_yield_pct": 5.63,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 370,
+            "sale_sample": 370,
+            "rent_sample": 23
           }
         ]
       },
       "Wadi Al Safa 7": {
         "current": {
-          "median_price_aed": 1553938,
+          "median_price_aed": 1553940,
           "median_price_per_sqm_aed": 14184,
           "gross_rental_yield_pct": 4.02,
           "annual_rent_per_sqm_aed": null,
-          "sample_size": 191,
-          "sale_sample": 191,
+          "sample_size": 193,
+          "sale_sample": 193,
           "rent_sample": 86
         },
         "confidence": "High",
@@ -60217,19 +61153,19 @@
             "median_price_aed_pct": 0.32,
             "median_price_per_sqm_aed_pct": -0.07,
             "gross_rental_yield_pp": -0.06,
-            "sample_size_pct": 1.6
+            "sample_size_pct": 2.66
           },
           "30d": {
             "median_price_aed_pct": 2.13,
             "median_price_per_sqm_aed_pct": 0.9,
             "gross_rental_yield_pp": -0.5,
-            "sample_size_pct": 15.76
+            "sample_size_pct": 16.97
           },
           "90d": {
-            "median_price_aed_pct": 13.51,
-            "median_price_per_sqm_aed_pct": 1.26,
-            "gross_rental_yield_pp": -0.12,
-            "sample_size_pct": 117.05
+            "median_price_aed_pct": 14.15,
+            "median_price_per_sqm_aed_pct": 0.9,
+            "gross_rental_yield_pp": -0.1,
+            "sample_size_pct": 116.85
           }
         },
         "series": [
@@ -60852,6 +61788,16 @@
             "sample_size": 191,
             "sale_sample": 191,
             "rent_sample": 86
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 1553940,
+            "median_price_per_sqm_aed": 14184,
+            "gross_rental_yield_pct": 4.02,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 193,
+            "sale_sample": 193,
+            "rent_sample": 86
           }
         ]
       },
@@ -60863,7 +61809,7 @@
           "annual_rent_per_sqm_aed": null,
           "sample_size": 0,
           "sale_sample": 0,
-          "rent_sample": null
+          "rent_sample": 0
         },
         "confidence": "Insufficient",
         "changes": {
@@ -61506,6 +62452,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 0
           }
         ]
       },
@@ -62120,6 +63076,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -62714,6 +63680,16 @@
             "sample_size": 1,
             "sale_sample": 1,
             "rent_sample": 1
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": 6900000,
+            "median_price_per_sqm_aed": 20872,
+            "gross_rental_yield_pct": 3.08,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 1,
+            "sale_sample": 1,
+            "rent_sample": 1
           }
         ]
       },
@@ -63218,6 +64194,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -63692,6 +64678,16 @@
             "sample_size": 0,
             "sale_sample": 0,
             "rent_sample": null
+          },
+          {
+            "date": "2026-12-09",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": null
           }
         ]
       },
@@ -63739,6 +64735,16 @@
           },
           {
             "date": "2026-12-08",
+            "median_price_aed": null,
+            "median_price_per_sqm_aed": null,
+            "gross_rental_yield_pct": null,
+            "annual_rent_per_sqm_aed": null,
+            "sample_size": 0,
+            "sale_sample": 0,
+            "rent_sample": 11
+          },
+          {
+            "date": "2026-12-09",
             "median_price_aed": null,
             "median_price_per_sqm_aed": null,
             "gross_rental_yield_pct": null,
