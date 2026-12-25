@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "source_date": "2026-12-21",
-  "captured_at": "2026-12-24T00:30:57.980Z",
+  "source_date": "2026-12-22",
+  "captured_at": "2026-12-25T00:23:04.510Z",
   "source": {
     "provider": "DXB Data",
     "endpoint": "https://dxbdata.io/mcp",
@@ -9,33 +9,33 @@
     "authentication": "none"
   },
   "overview": {
-    "total_transactions": 95595,
+    "total_transactions": 96642,
     "areas": 168,
     "period": {
       "from": "2026-06-23",
-      "to": "2026-12-21"
+      "to": "2026-12-22"
     },
-    "median_sale_price_aed": 1287750,
+    "median_sale_price_aed": 1282800,
     "top_areas_by_volume": [
       {
         "area": "Madinat Al Mataar",
-        "n": 7786
+        "n": 7815
       },
       {
         "area": "Al Barsha South Fourth",
-        "n": 6533
+        "n": 6577
       },
       {
         "area": "Jabal Ali First",
-        "n": 4443
+        "n": 4459
       },
       {
         "area": "Business Bay",
-        "n": 4030
+        "n": 4054
       },
       {
         "area": "Wadi Al Safa 5",
-        "n": 3817
+        "n": 3839
       }
     ],
     "source": "Dubai Land Department (official transactions)"
@@ -58,89 +58,89 @@
         "area": "Al Barsha South Fifth",
         "property_type": "Flat",
         "median_price_aed": 1050000,
-        "median_price_per_sqm_aed": 17348,
+        "median_price_per_sqm_aed": 17351,
         "gross_rental_yield_pct": 6.04,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 986,
-        "sale_sample": 986,
+        "sample_size": 993,
+        "sale_sample": 993,
         "rent_sample": 22
       },
       {
         "area": "Al Barsha South Fourth",
         "property_type": "Flat",
         "median_price_aed": 980000,
-        "median_price_per_sqm_aed": 15412,
-        "gross_rental_yield_pct": 6.21,
+        "median_price_per_sqm_aed": 15424,
+        "gross_rental_yield_pct": 6.2,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 4374,
-        "sale_sample": 4374,
-        "rent_sample": 173
+        "sample_size": 4404,
+        "sale_sample": 4404,
+        "rent_sample": 174
       },
       {
         "area": "Al Barshaa South Second",
         "property_type": "Flat",
-        "median_price_aed": 857703,
-        "median_price_per_sqm_aed": 18342,
-        "gross_rental_yield_pct": 5.35,
+        "median_price_aed": 854000,
+        "median_price_per_sqm_aed": 18370,
+        "gross_rental_yield_pct": 5.34,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 462,
-        "sale_sample": 462,
+        "sample_size": 470,
+        "sale_sample": 470,
         "rent_sample": 10
       },
       {
         "area": "Al Barshaa South Third",
         "property_type": "Flat",
-        "median_price_aed": 866521,
-        "median_price_per_sqm_aed": 16720,
+        "median_price_aed": 868521,
+        "median_price_per_sqm_aed": 16717,
         "gross_rental_yield_pct": 4.51,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1320,
-        "sale_sample": 1320,
+        "sample_size": 1324,
+        "sale_sample": 1324,
         "rent_sample": 174
       },
       {
         "area": "Al Goze Fourth",
         "property_type": "Flat",
-        "median_price_aed": 652500,
+        "median_price_aed": 667500,
         "median_price_per_sqm_aed": 10029,
         "gross_rental_yield_pct": 7.27,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 34,
-        "sale_sample": 34,
+        "sample_size": 36,
+        "sale_sample": 36,
         "rent_sample": 9
       },
       {
         "area": "Al Hebiah Fifth",
         "property_type": "Flat",
-        "median_price_aed": 777000,
-        "median_price_per_sqm_aed": 18680,
-        "gross_rental_yield_pct": 3.6,
+        "median_price_aed": 776000,
+        "median_price_per_sqm_aed": 18681,
+        "gross_rental_yield_pct": 3.61,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1292,
-        "sale_sample": 1292,
-        "rent_sample": 32
+        "sample_size": 1303,
+        "sale_sample": 1303,
+        "rent_sample": 33
       },
       {
         "area": "Al Hebiah First",
         "property_type": "Flat",
         "median_price_aed": 1100000,
-        "median_price_per_sqm_aed": 17018,
-        "gross_rental_yield_pct": 4.22,
+        "median_price_per_sqm_aed": 16980,
+        "gross_rental_yield_pct": 4.23,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1462,
-        "sale_sample": 1462,
+        "sample_size": 1476,
+        "sale_sample": 1476,
         "rent_sample": 18
       },
       {
         "area": "Al Hebiah Fourth",
         "property_type": "Flat",
-        "median_price_aed": 801000,
-        "median_price_per_sqm_aed": 13100,
-        "gross_rental_yield_pct": 5.95,
+        "median_price_aed": 800500,
+        "median_price_per_sqm_aed": 13064,
+        "gross_rental_yield_pct": 5.93,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 921,
-        "sale_sample": 921,
-        "rent_sample": 48
+        "sample_size": 926,
+        "sale_sample": 926,
+        "rent_sample": 49
       },
       {
         "area": "Al Hebiah Second",
@@ -156,24 +156,24 @@
       {
         "area": "Al Hebiah Third",
         "property_type": "Flat",
-        "median_price_aed": 1180950,
-        "median_price_per_sqm_aed": 18779,
-        "gross_rental_yield_pct": 5.63,
+        "median_price_aed": 1181100,
+        "median_price_per_sqm_aed": 18760,
+        "gross_rental_yield_pct": 5.64,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 688,
-        "sale_sample": 688,
+        "sample_size": 693,
+        "sale_sample": 693,
         "rent_sample": 29
       },
       {
         "area": "Al Jadaf",
         "property_type": "Flat",
-        "median_price_aed": 1234999,
-        "median_price_per_sqm_aed": 20369,
+        "median_price_aed": 1235519,
+        "median_price_per_sqm_aed": 20356,
         "gross_rental_yield_pct": 3.81,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1839,
-        "sale_sample": 1839,
-        "rent_sample": 117
+        "sample_size": 1860,
+        "sale_sample": 1860,
+        "rent_sample": 119
       },
       {
         "area": "Al Khairan First",
@@ -182,8 +182,8 @@
         "median_price_per_sqm_aed": 26683,
         "gross_rental_yield_pct": 5.16,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1251,
-        "sale_sample": 1251,
+        "sample_size": 1267,
+        "sale_sample": 1267,
         "rent_sample": 42
       },
       {
@@ -191,11 +191,11 @@
         "property_type": "Flat",
         "median_price_aed": 2550000,
         "median_price_per_sqm_aed": 13979,
-        "gross_rental_yield_pct": 6.96,
+        "gross_rental_yield_pct": 7.18,
         "annual_rent_per_sqm_aed": null,
         "sample_size": 17,
         "sale_sample": 17,
-        "rent_sample": 19
+        "rent_sample": 20
       },
       {
         "area": "Al Merkadh",
@@ -204,31 +204,31 @@
         "median_price_per_sqm_aed": 21247,
         "gross_rental_yield_pct": 6.84,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1204,
-        "sale_sample": 1204,
+        "sample_size": 1206,
+        "sale_sample": 1206,
         "rent_sample": 49
       },
       {
         "area": "Al Satwa",
         "property_type": "Flat",
-        "median_price_aed": 1540288,
-        "median_price_per_sqm_aed": 24214,
+        "median_price_aed": 1540094,
+        "median_price_per_sqm_aed": 24217,
         "gross_rental_yield_pct": 4.43,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 313,
-        "sale_sample": 313,
+        "sample_size": 314,
+        "sale_sample": 314,
         "rent_sample": 92
       },
       {
         "area": "Al Thanyah Fifth",
         "property_type": "Flat",
-        "median_price_aed": 1969828,
-        "median_price_per_sqm_aed": 23543,
+        "median_price_aed": 1970828,
+        "median_price_per_sqm_aed": 23626,
         "gross_rental_yield_pct": 4.55,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1047,
-        "sale_sample": 1047,
-        "rent_sample": 65
+        "sample_size": 1053,
+        "sale_sample": 1053,
+        "rent_sample": 66
       },
       {
         "area": "Al Thanyah First",
@@ -244,34 +244,34 @@
       {
         "area": "Al Thanyah Third",
         "property_type": "Flat",
-        "median_price_aed": 1967073,
-        "median_price_per_sqm_aed": 19627,
+        "median_price_aed": 1934145,
+        "median_price_per_sqm_aed": 19622,
         "gross_rental_yield_pct": 6.38,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 218,
-        "sale_sample": 218,
+        "sample_size": 219,
+        "sale_sample": 219,
         "rent_sample": 38
       },
       {
         "area": "Al Warsan First",
         "property_type": "Flat",
-        "median_price_aed": 480250,
-        "median_price_per_sqm_aed": 7955,
+        "median_price_aed": 480500,
+        "median_price_per_sqm_aed": 7956,
         "gross_rental_yield_pct": 7.61,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 862,
-        "sale_sample": 862,
-        "rent_sample": 334
+        "sample_size": 863,
+        "sale_sample": 863,
+        "rent_sample": 340
       },
       {
         "area": "Al Wasl",
         "property_type": "Flat",
-        "median_price_aed": 2950000,
-        "median_price_per_sqm_aed": 32458,
-        "gross_rental_yield_pct": 3.96,
+        "median_price_aed": 2949500,
+        "median_price_per_sqm_aed": 32393,
+        "gross_rental_yield_pct": 3.97,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 341,
-        "sale_sample": 341,
+        "sample_size": 344,
+        "sale_sample": 344,
         "rent_sample": 22
       },
       {
@@ -279,43 +279,43 @@
         "property_type": "Flat",
         "median_price_aed": 1314944,
         "median_price_per_sqm_aed": 14908,
-        "gross_rental_yield_pct": 6.46,
+        "gross_rental_yield_pct": 6.43,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 590,
-        "sale_sample": 590,
-        "rent_sample": 27
+        "sample_size": 592,
+        "sale_sample": 592,
+        "rent_sample": 28
       },
       {
         "area": "Burj Khalifa",
         "property_type": "Flat",
         "median_price_aed": 2850000,
         "median_price_per_sqm_aed": 27812,
-        "gross_rental_yield_pct": 5.33,
+        "gross_rental_yield_pct": 5.34,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 867,
-        "sale_sample": 867,
-        "rent_sample": 59
+        "sample_size": 871,
+        "sale_sample": 871,
+        "rent_sample": 60
       },
       {
         "area": "Business Bay",
         "property_type": "Flat",
         "median_price_aed": 1834379,
-        "median_price_per_sqm_aed": 23340,
-        "gross_rental_yield_pct": 4.91,
+        "median_price_per_sqm_aed": 23265,
+        "gross_rental_yield_pct": 4.89,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1862,
-        "sale_sample": 1862,
-        "rent_sample": 115
+        "sample_size": 1878,
+        "sale_sample": 1878,
+        "rent_sample": 116
       },
       {
         "area": "Dubai Investment Park First",
         "property_type": "Flat",
-        "median_price_aed": 658495,
-        "median_price_per_sqm_aed": 10293,
+        "median_price_aed": 657998,
+        "median_price_per_sqm_aed": 10292,
         "gross_rental_yield_pct": 8.33,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 711,
-        "sale_sample": 711,
+        "sample_size": 712,
+        "sale_sample": 712,
         "rent_sample": 21
       },
       {
@@ -333,12 +333,12 @@
         "area": "Hadaeq Sheikh Mohammed Bin Rashid",
         "property_type": "Flat",
         "median_price_aed": 2100000,
-        "median_price_per_sqm_aed": 24430,
-        "gross_rental_yield_pct": 5.72,
+        "median_price_per_sqm_aed": 24446,
+        "gross_rental_yield_pct": 5.7,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 781,
-        "sale_sample": 781,
-        "rent_sample": 37
+        "sample_size": 784,
+        "sale_sample": 784,
+        "rent_sample": 39
       },
       {
         "area": "Hessyan First",
@@ -354,23 +354,23 @@
       {
         "area": "Jabal Ali First",
         "property_type": "Flat",
-        "median_price_aed": 1558000,
-        "median_price_per_sqm_aed": 16996,
+        "median_price_aed": 1557000,
+        "median_price_per_sqm_aed": 16994,
         "gross_rental_yield_pct": 4.87,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 2242,
-        "sale_sample": 2242,
-        "rent_sample": 331
+        "sample_size": 2255,
+        "sale_sample": 2255,
+        "rent_sample": 335
       },
       {
         "area": "Jabal Ali Industrial Second",
         "property_type": "Flat",
-        "median_price_aed": 736949,
-        "median_price_per_sqm_aed": 18576,
+        "median_price_aed": 737129,
+        "median_price_per_sqm_aed": 18590,
         "gross_rental_yield_pct": 6.22,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 2472,
-        "sale_sample": 2472,
+        "sample_size": 2480,
+        "sale_sample": 2480,
         "rent_sample": 5
       },
       {
@@ -391,8 +391,8 @@
         "median_price_per_sqm_aed": 18322,
         "gross_rental_yield_pct": 4.93,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 6467,
-        "sale_sample": 6467,
+        "sample_size": 6475,
+        "sale_sample": 6475,
         "rent_sample": 79
       },
       {
@@ -402,74 +402,74 @@
         "median_price_per_sqm_aed": 22764,
         "gross_rental_yield_pct": 4.84,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1396,
-        "sale_sample": 1396,
-        "rent_sample": 153
+        "sample_size": 1405,
+        "sale_sample": 1405,
+        "rent_sample": 156
       },
       {
         "area": "Me'Aisem First",
         "property_type": "Flat",
-        "median_price_aed": 780502,
+        "median_price_aed": 780223,
         "median_price_per_sqm_aed": 15034,
         "gross_rental_yield_pct": 5.71,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 1179,
-        "sale_sample": 1179,
+        "sample_size": 1183,
+        "sale_sample": 1183,
         "rent_sample": 31
       },
       {
         "area": "Mirdif",
         "property_type": "Flat",
-        "median_price_aed": 1768141,
-        "median_price_per_sqm_aed": 12412,
+        "median_price_aed": 1766282,
+        "median_price_per_sqm_aed": 12393,
         "gross_rental_yield_pct": 4.62,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 64,
-        "sale_sample": 64,
-        "rent_sample": 466
+        "sample_size": 65,
+        "sale_sample": 65,
+        "rent_sample": 470
       },
       {
         "area": "Nad Al Hamar",
         "property_type": "Flat",
-        "median_price_aed": 1414000,
-        "median_price_per_sqm_aed": 11746,
-        "gross_rental_yield_pct": 5.76,
+        "median_price_aed": 1415000,
+        "median_price_per_sqm_aed": 11762,
+        "gross_rental_yield_pct": 5.75,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 37,
-        "sale_sample": 37,
+        "sample_size": 41,
+        "sale_sample": 41,
         "rent_sample": 11
       },
       {
         "area": "Nad Al Shiba First",
         "property_type": "Flat",
-        "median_price_aed": 1411000,
-        "median_price_per_sqm_aed": 36610,
+        "median_price_aed": 1418000,
+        "median_price_per_sqm_aed": 36585,
         "gross_rental_yield_pct": 2.57,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 726,
-        "sale_sample": 726,
+        "sample_size": 742,
+        "sale_sample": 742,
         "rent_sample": 22
       },
       {
         "area": "Nadd Hessa",
         "property_type": "Flat",
         "median_price_aed": 900000,
-        "median_price_per_sqm_aed": 11958,
-        "gross_rental_yield_pct": 6.42,
+        "median_price_per_sqm_aed": 11969,
+        "gross_rental_yield_pct": 6.38,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 624,
-        "sale_sample": 624,
-        "rent_sample": 121
+        "sample_size": 629,
+        "sale_sample": 629,
+        "rent_sample": 124
       },
       {
         "area": "Palm Jumeirah",
         "property_type": "Flat",
         "median_price_aed": 4999999,
-        "median_price_per_sqm_aed": 33566,
-        "gross_rental_yield_pct": 4.01,
+        "median_price_per_sqm_aed": 33888,
+        "gross_rental_yield_pct": 3.97,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 364,
-        "sale_sample": 364,
+        "sample_size": 368,
+        "sale_sample": 368,
         "rent_sample": 40
       },
       {
@@ -486,12 +486,12 @@
       {
         "area": "Saih Shuaib 2",
         "property_type": "Flat",
-        "median_price_aed": 642176,
-        "median_price_per_sqm_aed": 15533,
-        "gross_rental_yield_pct": 6.08,
+        "median_price_aed": 644000,
+        "median_price_per_sqm_aed": 15544,
+        "gross_rental_yield_pct": 6.07,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 434,
-        "sale_sample": 434,
+        "sample_size": 440,
+        "sale_sample": 440,
         "rent_sample": 5
       },
       {
@@ -503,7 +503,7 @@
         "annual_rent_per_sqm_aed": null,
         "sample_size": 51,
         "sale_sample": 51,
-        "rent_sample": 52
+        "rent_sample": 53
       },
       {
         "area": "Trade Center Second",
@@ -519,12 +519,12 @@
       {
         "area": "Wadi Al Safa 2",
         "property_type": "Flat",
-        "median_price_aed": 899770,
+        "median_price_aed": 900000,
         "median_price_per_sqm_aed": 10764,
         "gross_rental_yield_pct": 6.11,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 526,
-        "sale_sample": 526,
+        "sample_size": 527,
+        "sale_sample": 527,
         "rent_sample": 23
       },
       {
@@ -534,30 +534,30 @@
         "median_price_per_sqm_aed": 15328,
         "gross_rental_yield_pct": 4.75,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 2346,
-        "sale_sample": 2346,
+        "sample_size": 2364,
+        "sale_sample": 2364,
         "rent_sample": 28
       },
       {
         "area": "Wadi Al Safa 4",
         "property_type": "Flat",
-        "median_price_aed": 641500,
-        "median_price_per_sqm_aed": 18411,
+        "median_price_aed": 642000,
+        "median_price_per_sqm_aed": 18413,
         "gross_rental_yield_pct": null,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 2364,
-        "sale_sample": 2364,
+        "sample_size": 2369,
+        "sale_sample": 2369,
         "rent_sample": 0
       },
       {
         "area": "Wadi Al Safa 5",
         "property_type": "Flat",
-        "median_price_aed": 849070,
-        "median_price_per_sqm_aed": 15287,
+        "median_price_aed": 850000,
+        "median_price_per_sqm_aed": 15271,
         "gross_rental_yield_pct": 3.83,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 2363,
-        "sale_sample": 2363,
+        "sample_size": 2374,
+        "sale_sample": 2374,
         "rent_sample": 43
       },
       {
@@ -574,12 +574,12 @@
       {
         "area": "Warsan Fourth",
         "property_type": "Flat",
-        "median_price_aed": 785000,
-        "median_price_per_sqm_aed": 12686,
+        "median_price_aed": 789341,
+        "median_price_per_sqm_aed": 12690,
         "gross_rental_yield_pct": 5.14,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 783,
-        "sale_sample": 783,
+        "sample_size": 792,
+        "sale_sample": 792,
         "rent_sample": 33
       },
       {
@@ -637,7 +637,7 @@
         "annual_rent_per_sqm_aed": null,
         "sample_size": 0,
         "sale_sample": 0,
-        "rent_sample": 3
+        "rent_sample": null
       },
       {
         "area": "Al Barshaa South Third",
@@ -743,11 +743,11 @@
         "property_type": "Villa",
         "median_price_aed": 6900000,
         "median_price_per_sqm_aed": 20872,
-        "gross_rental_yield_pct": 3.08,
+        "gross_rental_yield_pct": 4.3,
         "annual_rent_per_sqm_aed": null,
         "sample_size": 1,
         "sale_sample": 1,
-        "rent_sample": 1
+        "rent_sample": 2
       },
       {
         "area": "Al Merkadh",
@@ -901,7 +901,7 @@
         "annual_rent_per_sqm_aed": null,
         "sample_size": 0,
         "sale_sample": 0,
-        "rent_sample": 13
+        "rent_sample": 14
       },
       {
         "area": "Jabal Ali First",
@@ -943,8 +943,8 @@
         "median_price_per_sqm_aed": 14899,
         "gross_rental_yield_pct": 4.18,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 486,
-        "sale_sample": 486,
+        "sample_size": 490,
+        "sale_sample": 490,
         "rent_sample": 10
       },
       {
@@ -961,12 +961,12 @@
       {
         "area": "Me'Aisem First",
         "property_type": "Villa",
-        "median_price_aed": 6750000,
-        "median_price_per_sqm_aed": 29769,
-        "gross_rental_yield_pct": 3.66,
+        "median_price_aed": 6600000,
+        "median_price_per_sqm_aed": 30204,
+        "gross_rental_yield_pct": 3.61,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 12,
-        "sale_sample": 12,
+        "sample_size": 13,
+        "sale_sample": 13,
         "rent_sample": 4
       },
       {
@@ -978,7 +978,7 @@
         "annual_rent_per_sqm_aed": null,
         "sample_size": 3,
         "sale_sample": 3,
-        "rent_sample": 104
+        "rent_sample": 105
       },
       {
         "area": "Nad Al Hamar",
@@ -994,12 +994,12 @@
       {
         "area": "Nad Al Shiba First",
         "property_type": "Villa",
-        "median_price_aed": 5550000,
+        "median_price_aed": 5600000,
         "median_price_per_sqm_aed": 24310,
         "gross_rental_yield_pct": 3.2,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 48,
-        "sale_sample": 48,
+        "sample_size": 49,
+        "sale_sample": 49,
         "rent_sample": null
       },
       {
@@ -1038,12 +1038,12 @@
       {
         "area": "Saih Shuaib 2",
         "property_type": "Villa",
-        "median_price_aed": 1250000,
-        "median_price_per_sqm_aed": 9745,
+        "median_price_aed": 1525000,
+        "median_price_per_sqm_aed": 9760,
         "gross_rental_yield_pct": null,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 17,
-        "sale_sample": 17,
+        "sample_size": 18,
+        "sale_sample": 18,
         "rent_sample": null
       },
       {
@@ -1082,35 +1082,35 @@
       {
         "area": "Wadi Al Safa 3",
         "property_type": "Villa",
-        "median_price_aed": 3380000,
-        "median_price_per_sqm_aed": 24055,
+        "median_price_aed": 3390000,
+        "median_price_per_sqm_aed": 24054,
         "gross_rental_yield_pct": 2.74,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 235,
-        "sale_sample": 235,
+        "sample_size": 236,
+        "sale_sample": 236,
         "rent_sample": 9
       },
       {
         "area": "Wadi Al Safa 4",
         "property_type": "Villa",
         "median_price_aed": 4250000,
-        "median_price_per_sqm_aed": 15554,
-        "gross_rental_yield_pct": 5.05,
+        "median_price_per_sqm_aed": 15584,
+        "gross_rental_yield_pct": 5.04,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 25,
-        "sale_sample": 25,
+        "sample_size": 26,
+        "sale_sample": 26,
         "rent_sample": 2
       },
       {
         "area": "Wadi Al Safa 5",
         "property_type": "Villa",
-        "median_price_aed": 3160000,
-        "median_price_per_sqm_aed": 16428,
-        "gross_rental_yield_pct": 5.56,
+        "median_price_aed": 3163635,
+        "median_price_per_sqm_aed": 16377,
+        "gross_rental_yield_pct": 5.57,
         "annual_rent_per_sqm_aed": null,
-        "sample_size": 389,
-        "sale_sample": 389,
-        "rent_sample": 27
+        "sample_size": 393,
+        "sale_sample": 393,
+        "rent_sample": 28
       },
       {
         "area": "Wadi Al Safa 7",
