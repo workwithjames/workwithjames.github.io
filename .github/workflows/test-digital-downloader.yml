@@ -37,3 +37,7 @@ jobs:
           MP4_TEST_FILE="$RUNNER_TEMP/test.mp4" node --test tests/youtube-downloader.test.mjs
       - name: Exercise the desktop helper with local video and audio
         run: python3 tests/youtube-desktop.py
+      - name: Check the public downloader test clip on request
+        if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[check-video]')
+        timeout-minutes: 2
+        run: python3 tests/youtube-desktop.py --live
