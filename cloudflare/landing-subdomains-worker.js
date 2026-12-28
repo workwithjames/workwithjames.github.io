@@ -7,6 +7,8 @@
  * competing with the campaign subdomains in search results.
  */
 
+import { downloadVideo } from './youtube-download.js';
+
 const ORIGIN = 'https://jamesrealty.uk';
 const HOSTS = {
   'emaar.jamesrealty.uk': '/landing/emaar/',
@@ -237,7 +239,20 @@ async function handleDigital(request,env,incoming){if(incoming.pathname==='/api/
 export default {
   async fetch(request, env) {
     const incoming = new URL(request.url);
-    if (incoming.hostname === 'digital.jamesrealty.uk') return handleDigital(request, env, incoming);
+    if (incoming.hostname === 'digital.jamesrealty.uk' && incoming.pathname === '/api/youtube-download') {
+      return downloadVideo(request, env, readLimitedJson);
+    }
+    if (incoming.hostname === 'digital.jamesrealty.uk' && incoming.pathname === '/youtube-downloader/') {
+      return Response.redirect('https://digital.jamesrealty.uk/youtube-downloader', 308);
+    }
+    if (incoming.hostname === 'digital.jamesrealty.uk') {
+      const result = await handleDigital(request, env, incoming);
+      if (incoming.pathname === '/youtube-downloader' && result.ok) {
+        result.headers.set('X-Robots-Tag', 'noindex, follow');
+        result.headers.set('Referrer-Policy', 'strict-origin');
+      }
+      return result;
+    }
     const sourcePath = HOSTS[incoming.hostname];
     if (!sourcePath) return plain('Unknown James Realty landing-page host', 404);
 

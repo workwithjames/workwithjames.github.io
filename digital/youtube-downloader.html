@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0b09">
+  <meta name="referrer" content="strict-origin">
+  <meta name="robots" content="noindex,follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://i.ytimg.com; connect-src 'self' http://127.0.0.1:51327; base-uri 'none'; form-action 'none'">
+  <title>YouTube Video Downloader | James Digital</title>
+  <meta name="description" content="Save an authorized YouTube video or Short as an MP4 with sound. Choose browser or desktop downloads.">
+  <link rel="canonical" href="https://digital.jamesrealty.uk/youtube-downloader">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/youtube-downloader.css">
+  <script type="module" src="/youtube-downloader.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="help-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.7 2.5c-1 .6-1.7 1-1.7 2.2M12 17h.01"/></symbol>
+    <symbol id="clip" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="4" rx="1.5"/><path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m10 14 4-4M7.5 9.5l-3 3a5 5 0 0 0 7 7l3-3M9.5 7.5l3-3a5 5 0 0 1 7 7l-3 3"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5zM9 12l2 2 4-4"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="/" aria-label="James Digital home"><span>JD</span>James Digital</a>
+    <button id="help" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#help-icon"/></svg>How it works</button>
+  </header>
+  <main>
+    <div class="art" aria-hidden="true">
+      <svg class="waves" viewBox="0 0 1440 240" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="gold">
+            <stop stop-color="#90622a" stop-opacity=".16"/><stop offset=".23" stop-color="#d49644" stop-opacity=".65"/>
+            <stop offset=".5" stop-color="#ffe89b"/><stop offset=".77" stop-color="#d49644" stop-opacity=".65"/>
+            <stop offset="1" stop-color="#90622a" stop-opacity=".16"/>
+          </linearGradient>
+        </defs>
+        <g id="threads" stroke="url(#gold)" stroke-width=".8" fill="none"></g>
+      </svg>
+      <div class="play"><svg viewBox="0 0 36 40"><path d="M5 5.2Q5 .6 9 2.8L33 17.4Q37 20 33 22.6L9 37.2Q5 39.4 5 34.8Z"/></svg></div>
+    </div>
+    <h1>YouTube video <em>downloader</em></h1>
+    <p class="lead">Save a video or Short as an MP4 with sound.</p>
+    <form id="form" novalidate>
+      <div class="options">
+        <label for="url">YouTube link</label>
+        <div class="modes" role="group" aria-label="Download method">
+          <button type="button" id="web" aria-pressed="true">Browser</button>
+          <button type="button" id="desktop" aria-pressed="false">Desktop</button>
+        </div>
+      </div>
+      <div class="controls">
+        <div class="field">
+          <svg aria-hidden="true"><use href="#link"/></svg>
+          <input type="text" inputmode="url" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+            id="url" maxlength="2048" placeholder="Paste a YouTube link here" aria-describedby="hint message">
+          <button type="button" id="paste"><svg aria-hidden="true"><use href="#clip"/></svg>Paste</button>
+          <button type="button" id="clear" hidden aria-label="Clear link"><svg aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <button id="go" type="submit" class="primary"><svg aria-hidden="true"><use href="#arrow"/></svg><span id="action">Download MP4</span></button>
+      </div>
+      <div id="preview" hidden>
+        <img id="thumb" alt="" width="96" height="54" referrerpolicy="no-referrer" hidden>
+        <div><strong id="video-title"></strong><a id="watch" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+      </div>
+      <div id="quality-wrap" hidden>
+        <label for="quality">Preferred quality</label>
+        <select id="quality">
+          <option value="best">Best available</option>
+          <option value="2160">2160p · 4K</option><option value="1080">1080p · Full HD</option>
+          <option value="720">720p · HD</option><option value="480">480p</option><option value="360">360p</option>
+        </select>
+      </div>
+      <p class="hint" id="hint">Browser downloads support single MP4 files up to 128 MB.</p>
+      <div id="feedback" hidden>
+        <progress id="progress" max="100" aria-label="Download progress" hidden></progress>
+        <div class="response"><p id="message" role="status" aria-live="polite"></p><button type="button" id="cancel" hidden>Cancel</button></div>
+        <a id="save" download hidden>Save MP4 again</a>
+        <div id="choices" hidden>
+          <button type="button" id="switch">Use desktop</button>
+          <a href="https://studio.youtube.com/" rel="noopener noreferrer" target="_blank">My uploads in YouTube Studio ↗</a>
+        </div>
+      </div>
+      <div id="setup" hidden>
+        <h2>Save on your computer</h2>
+        <p>Install yt-dlp, FFmpeg and Deno once. Run the command for your system, then open a fresh terminal.</p>
+        <select id="platform" aria-label="Operating system">
+          <option value="windows">Windows · PowerShell</option>
+          <option value="mac">macOS · Homebrew</option>
+          <option value="linux">Linux</option>
+        </select>
+        <div class="code" id="install-box"><code id="install"></code><button type="button" data-copy="install">Copy</button></div>
+        <p id="linux" hidden>Install <a href="https://github.com/yt-dlp/yt-dlp/wiki/Installation" target="_blank" rel="noreferrer">yt-dlp</a> with its default dependencies, FFmpeg and <a href="https://deno.com/" target="_blank" rel="noreferrer">Deno</a>.</p>
+        <section id="one" hidden>
+          <h3>Download this video</h3>
+          <p>Run this command to save the MP4 in your Downloads folder.</p>
+          <div class="code"><code id="command"></code><button type="button" data-copy="command">Copy</button></div>
+        </section>
+        <details>
+          <summary>Connect this page for repeat downloads</summary>
+          <p>Save the <a href="/james-video-desktop.js" download>desktop helper</a> in a trusted folder. Review the script, then run this command from that folder.</p>
+          <div class="code"><code id="launch">deno run --allow-net=127.0.0.1:51327 --allow-run=yt-dlp james-video-desktop.js</code><button type="button" data-copy="launch">Copy</button></div>
+          <p>Open the private link printed in the terminal. Keep the terminal open while using the page. The helper connects only on this computer and runs yt-dlp for each download. Press Ctrl+C to stop it.</p>
+        </details>
+      </div>
+      <noscript>Enable JavaScript to check your link and download a video.</noscript>
+    </form>
+    <p class="notice"><svg aria-hidden="true"><use href="#shield"/></svg>Only download videos you own or have permission to save.</p>
+  </main>
+  <footer>
+    <span>© 2026 James Digital</span>
+    <nav><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  </footer>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <button id="dismiss" type="button" aria-label="Close guide"><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="guide-title">How it works</h2>
+    <h3>1. Paste a video link</h3>
+    <p>Copy a video or Short from YouTube’s Share menu. A link from a playlist saves only the selected video.</p>
+    <h3>2. Choose a method</h3>
+    <p><b>Browser</b> saves a single MP4 when YouTube offers video and sound together. If the file exceeds 128 MB, the tracks are separate or YouTube declines the request, use Desktop.</p>
+    <p><b>Desktop</b> uses yt-dlp and FFmpeg on your computer. Choose a preferred resolution, then run the command shown. For repeat downloads, connect the optional helper.</p>
+    <h3>3. Find your MP4</h3>
+    <p>Check your browser’s downloads or your computer’s Downloads folder. For your own private uploads, open <a href="https://studio.youtube.com/" target="_blank" rel="noreferrer">YouTube Studio</a> and choose Content → ⋮ → Download.</p>
+    <p class="fine">This tool supports individual public videos. It never asks for your Google password or cookies. Use it only where YouTube and the rights holder allow downloading.</p>
+  </dialog>
+</body>
+</html>
