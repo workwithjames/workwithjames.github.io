@@ -239,13 +239,13 @@ async function handleDigital(request,env,incoming){if(incoming.pathname==='/api/
 export default {
   async fetch(request, env) {
     const incoming = new URL(request.url);
-    if (incoming.hostname === 'digital.jamesrealty.uk' && incoming.pathname === '/api/youtube-download') {
-      return downloadVideo(request, env, readLimitedJson);
-    }
-    if (incoming.hostname === 'digital.jamesrealty.uk' && incoming.pathname === '/youtube-downloader/') {
-      return Response.redirect('https://digital.jamesrealty.uk/youtube-downloader', 308);
-    }
     if (incoming.hostname === 'digital.jamesrealty.uk') {
+      if (incoming.pathname === '/api/youtube-download') {
+        return downloadVideo(request, env, readLimitedJson);
+      }
+      if (incoming.pathname === '/youtube-downloader/') {
+        return Response.redirect('https://digital.jamesrealty.uk/youtube-downloader', 308);
+      }
       const result = await handleDigital(request, env, incoming);
       if (incoming.pathname === '/youtube-downloader' && result.ok) {
         result.headers.set('X-Robots-Tag', 'noindex, follow');

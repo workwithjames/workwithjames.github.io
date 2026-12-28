@@ -21,7 +21,7 @@ function run(id, quality, signal) {
     '--format', 'bv[ext=mp4]+ba[ext=m4a]/b[ext=mp4]',
     '--merge-output-format', 'mp4', '--paths', '~/Downloads',
     '--output', '%(title).140B [%(id)s].%(ext)s',
-    '--print', 'after_move:JD_SAVED', '--no-simulate', '--progress', '--newline',
+    '--print', 'after_move:JD_SAVED %(id)s', '--no-simulate', '--progress', '--newline',
     '--progress-template', 'download:JD_PROGRESS %(progress._percent_str)s',
   ];
   if (quality !== 'best') args.push('--format-sort', 'res:' + quality);
@@ -58,7 +58,7 @@ async function handle(request) {
           const lines = (pending + chunk).split(/\r?\n/);
           pending = lines.pop().slice(-200);
           for (const line of lines) {
-            if (line.trim() === 'JD_SAVED') saved = true;
+            if (line.trim() === 'JD_SAVED ' + match[1]) saved = true;
             const size = line.match(/^JD_PROGRESS\s+([\d.]+)%/);
             if (size) send(size[1]);
           }

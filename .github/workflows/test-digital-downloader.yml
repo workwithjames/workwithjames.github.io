@@ -1,0 +1,39 @@
+name: Test James Digital downloader
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'digital/youtube-*'
+      - 'digital/james-video-desktop.js'
+      - 'cloudflare/youtube-download.js'
+      - 'tests/youtube-*'
+      - '.github/workflows/test-digital-downloader.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Install media tools on the test runner
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python3 -m venv "$RUNNER_TEMP/yt"
+          "$RUNNER_TEMP/yt/bin/pip" install 'yt-dlp[default]'
+          npm install --prefix "$RUNNER_TEMP/js" deno@2
+          echo "$RUNNER_TEMP/yt/bin" >> "$GITHUB_PATH"
+          echo "$RUNNER_TEMP/js/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Test page, routing and MP4 handling
+        run: |
+          ffmpeg -v error -f lavfi -i testsrc2=size=480x270:rate=24 -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=44100 -t 1.5 -c:v libx264 -c:a aac -movflags +faststart "$RUNNER_TEMP/test.mp4"
+          MP4_TEST_FILE="$RUNNER_TEMP/test.mp4" node --test tests/youtube-downloader.test.mjs
+      - name: Exercise the desktop helper with local video and audio
+        run: python3 tests/youtube-desktop.py

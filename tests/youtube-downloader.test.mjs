@@ -113,7 +113,7 @@ test('the optional desktop companion accepts only local, paired, single-video re
     serve(options, fn) { assert.equal(options.hostname, '127.0.0.1'); handler = fn; },
     Command: class {
       constructor(name, options) { command = { name, ...options }; }
-      spawn() { return { stdout: new Response('JD_PROGRESS   12.5%\nJD_SAVED\n').body, status: Promise.resolve({success:true}) }; }
+      spawn() { return { stdout: new Response('JD_PROGRESS   12.5%\nJD_SAVED A_0-1234567\n').body, status: Promise.resolve({success:true}) }; }
     },
   };
   const helper = readFileSync(new URL('../digital/james-video-desktop.js', import.meta.url), 'utf8');
@@ -202,10 +202,48 @@ test('abort, truncated data, and unavailable sources never create files', async 
   globalThis.fetch = async () => new Response(bytes, { headers:{'content-type': 'video/mp4', 'x-video-bytes':'513'} });
   await submit();
   assert.match(element('message').textContent, /complete/);
-  globalThis.fetch = async () => Response.json({code:'separate'}, {status:422});
+  globalThis.fetch = async () => Response.json({code:'streaming'}, {status:422});
   await submit();
   assert.equal(element('choices').hidden, false);
   element('switch').onclick();
   assert.match(element('command').textContent, /yt-dlp .*A_0-1234567/);
   assert.equal(downloads.length, 0);
+});
+
+import { joinTracks } from '../digital/youtube-mux.js';
+import { execFileSync, spawnSync } from 'node:child_process';
+
+test('rejects invalid MP4 box sizes, unknown containers and invalid split points', () => {
+  for (const split of [-1, 0, 5, 9, 21, 1000]) {
+    assert.throws(() => joinTracks(new Uint8Array(64), split), /incompatible/);
+  }
+  assert.throws(() => joinTracks(new Uint8Array([...bytes,...bytes]), bytes.length), /incompatible/);
+});
+
+test('delivers and joins separate video and audio tracks without changing their samples', async t => {
+  if (spawnSync('ffmpeg', ['-version']).status !== 0) return t.skip('requires FFmpeg');
+  function ff(args, input) {
+    return execFileSync('ffmpeg', ['-v', 'error', ...args, 'pipe:1'], {input});
+  }
+  const opts = ['-t','1.5','-movflags','+empty_moov+default_base_moof+dash','-frag_duration','500000','-f','mp4'];
+  const video = ff(['-f','lavfi','-i','testsrc2=size=480x270:rate=24','-an','-c:v','libx264',...opts]);
+  const audio = ff(['-f','lavfi','-i','anullsrc=channel_layout=stereo:sample_rate=44100','-vn','-c:a','aac',...opts]);
+  const soundUrl = mediaUrl.replace('18','140');
+  const generic = {initRange:{start:'0'},approxDurationMs:'1500'};
+  mock({metadata:{streamingData:{adaptiveFormats:[
+    {...generic, url:soundUrl, mimeType:'audio/mp4; codecs="mp4a.40.2"',contentLength:String(audio.length)},
+    {...generic, url:mediaUrl, mimeType:'video/mp4; codecs="avc1.4d401f"',height:270,contentLength:String(video.length)},
+  ]}}, file:video });
+  const access = globalThis.fetch;
+  globalThis.fetch = async (target, options) => target === soundUrl ?
+    new Response(audio, {headers:{'content-type':'audio/mp4','content-length':String(audio.length)}}) : access(target, options);
+  const response = await worker.fetch(request(), env);
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('x-video-bytes'), String(video.length + audio.length));
+  assert.equal(response.headers.get('x-video-split'), String(video.length));
+  const file = joinTracks(new Uint8Array(await response.arrayBuffer()), video.length);
+  const result = Buffer.from(await file.arrayBuffer());
+  const samples = (input, stream) => ff(['-i','pipe:0','-map','0:' + stream,'-c','copy','-f','hash'],input);
+  assert.deepEqual(samples(result,'v'),samples(video,'v'));
+  assert.deepEqual(samples(result,'a'),samples(audio,'a'));
 });

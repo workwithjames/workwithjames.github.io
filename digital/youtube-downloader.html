@@ -11,8 +11,8 @@
   <meta name="description" content="Save an authorized YouTube video or Short as an MP4 with sound. Choose browser or desktop downloads.">
   <link rel="canonical" href="https://digital.jamesrealty.uk/youtube-downloader">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/youtube-downloader.css">
-  <script type="module" src="/youtube-downloader.js"></script>
+  <link rel="stylesheet" href="/youtube-downloader.css?v=2">
+  <script type="module" src="/youtube-downloader.js?v=2"></script>
 </head>
 <body>
   <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -73,7 +73,7 @@
           <option value="720">720p · HD</option><option value="480">480p</option><option value="360">360p</option>
         </select>
       </div>
-      <p class="hint" id="hint">Browser downloads support single MP4 files up to 128 MB.</p>
+      <p class="hint" id="hint">Browser downloads support compatible MP4 files up to 128 MB.</p>
       <div id="feedback" hidden>
         <progress id="progress" max="100" aria-label="Download progress" hidden></progress>
         <div class="response"><p id="message" role="status" aria-live="polite"></p><button type="button" id="cancel" hidden>Cancel</button></div>
@@ -119,7 +119,7 @@
     <h3>1. Paste a video link</h3>
     <p>Copy a video or Short from YouTube’s Share menu. A link from a playlist saves only the selected video.</p>
     <h3>2. Choose a method</h3>
-    <p><b>Browser</b> saves a single MP4 when YouTube offers video and sound together. If the file exceeds 128 MB, the tracks are separate or YouTube declines the request, use Desktop.</p>
+    <p><b>Browser</b> saves a ready-made MP4 or joins compatible audio and video tracks on your device. If the file exceeds 128 MB or the video is only available for streaming, try Desktop.</p>
     <p><b>Desktop</b> uses yt-dlp and FFmpeg on your computer. Choose a preferred resolution, then run the command shown. For repeat downloads, connect the optional helper.</p>
     <h3>3. Find your MP4</h3>
     <p>Check your browser’s downloads or your computer’s Downloads folder. For your own private uploads, open <a href="https://studio.youtube.com/" target="_blank" rel="noreferrer">YouTube Studio</a> and choose Content → ⋮ → Download.</p>

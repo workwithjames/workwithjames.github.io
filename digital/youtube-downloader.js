@@ -76,7 +76,7 @@ function mode(useDesktop) {
   $('quality-wrap').hidden = !desktop;
   $('setup').hidden = !desktop || Boolean(session);
   $('action').textContent = desktop && !session ? 'Show command' : 'Download MP4';
-  $('hint').textContent = !desktop ? 'Browser downloads support single MP4 files up to 128 MB.' :
+  $('hint').textContent = !desktop ? 'Browser downloads support compatible MP4 files up to 128 MB.' :
     session ? 'Using the desktop helper. Keep its terminal open until the download finishes.' :
     'Desktop uses yt-dlp on your computer to join video and sound at the closest available quality.';
   updateLink();
@@ -95,7 +95,11 @@ function busy(value) {
 const errors = {
   rate: 'Too many requests. Wait one minute and try again.',
   large: 'This video exceeds the browser size limit. Use Desktop for larger files.',
-  separate: 'YouTube didn’t offer a single MP4 with sound. Use Desktop to join the tracks.',
+  streaming: 'YouTube offered streaming only for this video. Try Desktop for authorized downloads.',
+  incompatible: 'This video’s tracks aren’t compatible with the browser. Try Desktop to save an MP4.',
+  signin: 'YouTube requires sign-in for this request. For your own uploads, use YouTube Studio.',
+  transfer: 'YouTube declined the file transfer. Try Desktop or use YouTube Studio for your own uploads.',
+  service: 'The video service didn’t respond. Try again or use Desktop.',
   unavailable: 'YouTube didn’t provide a downloadable MP4 here. Check that the video is public or use Desktop.',
   interrupted: 'The transfer stopped before the file was complete. Try again or use Desktop.',
   connection: 'The desktop helper did not respond. Open the private link from its terminal and allow local access, or run the download command.',
@@ -113,10 +117,14 @@ async function browserSave(id, signal) {
   });
   if (!response.ok) {
     const data = await response.json().catch(() => ({}));
+    if (data.title) $('video-title').textContent = data.title;
     throw new Error(Object.hasOwn(errors, data.code) ? data.code : 'network');
   }
   const bytes = Number(response.headers.get('x-video-bytes'));
-  if (!response.body || response.headers.get('content-type') !== 'video/mp4' ||
+  const split = Number(response.headers.get('x-video-split'));
+  const mime = split ? 'application/octet-stream' : 'video/mp4';
+  if (!response.body || response.headers.get('content-type') !== mime ||
+      !Number.isSafeInteger(split) || split < 0 || split >= bytes ||
       !Number.isSafeInteger(bytes) || bytes < 1 || bytes > 128 * 1024 * 1024) {
     await response.body?.cancel();
     throw new Error('unavailable');
@@ -125,7 +133,7 @@ async function browserSave(id, signal) {
   $('video-title').textContent = title;
   $('action').textContent = 'Downloading…';
   const reader = response.body.getReader();
-  const parts = [];
+  const parts = split ? new Uint8Array(bytes) : [];
   let total = 0, last = -1;
   for (;;) {
     const { done, value } = await reader.read();
@@ -135,7 +143,8 @@ async function browserSave(id, signal) {
       await reader.cancel();
       throw new Error('interrupted');
     }
-    parts.push(value);
+    if (split) parts.set(value, total - value.byteLength);
+    else parts.push(value);
     const pct = Math.floor(total * 100 / bytes);
     if (last !== pct) {
       last = $('progress').value = pct;
@@ -144,7 +153,18 @@ async function browserSave(id, signal) {
   }
   signal.throwIfAborted();
   if (total !== bytes) throw new Error('interrupted');
-  const file = new Blob(parts, { type: 'video/mp4' });
+  let file;
+  if (split) {
+    message('Joining video and audio…');
+    try {
+      const { joinTracks } = await import('./youtube-mux.js');
+      file = joinTracks(parts, split);
+    } catch {
+      throw new Error('incompatible');
+    }
+  } else {
+    file = new Blob(parts, { type: 'video/mp4' });
+  }
   if (await file.slice(4, 8).text() !== 'ftyp') throw new Error('interrupted');
   signal.throwIfAborted();
   const safe = title.replace(/[\\/:*?"<>|\u0000-\u001f\u202a-\u202e\u2066-\u2069]/g, ' ').trim().slice(0, 100);
@@ -219,6 +239,9 @@ $('form').addEventListener('submit', async event => {
     clearTimeout(timer);
     active = null;
     busy(false);
+    if (!$('feedback').hidden && $('feedback').getBoundingClientRect && $('feedback').getBoundingClientRect().bottom > window.innerHeight) {
+      $('feedback').scrollIntoView({ block: 'nearest' });
+    }
   }
 });
 
